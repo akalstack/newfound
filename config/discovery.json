@@ -1,0 +1,12 @@
+{
+  "about": "Star floor by age. A repository enters the data when it reaches the floor for its age, and leaves when it falls under half of it. No language, topic or category filter is applied.",
+  "tiers": [
+    { "maxAgeDays": 1, "minStars": 15 },
+    { "maxAgeDays": 3, "minStars": 60 },
+    { "maxAgeDays": 7, "minStars": 200 },
+    { "maxAgeDays": 30, "minStars": 600 },
+    { "maxAgeDays": 90, "minStars": 1500 },
+    { "maxAgeDays": 180, "minStars": 3000 },
+    { "maxAgeDays": 365, "minStars": 7000 }
+  ]
+}

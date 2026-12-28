@@ -1,0 +1,5 @@
+{
+  "about": "Teams that ship new tools often. Their new repositories are collected from a low star count. Add one by pull request.",
+  "minStars": 10,
+  "orgs": ["anomalyco", "astral-sh", "oven-sh", "charmbracelet", "vercel-labs", "cloudflare", "denoland", "tursodatabase", "zed-industries", "ggml-org", "modelcontextprotocol", "laravel"]
+}

@@ -1,0 +1,7 @@
+{
+  "about": "Fix mistakes the rules make. Keys are owner/name in lower case. icons takes an https image address, or \"none\" for a letter tile.",
+  "exclude": {},
+  "include": {},
+  "categories": {},
+  "icons": {}
+}

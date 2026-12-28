@@ -1,0 +1,21 @@
+{
+  "about": "Words that mean the same need. Any word in a group also finds the others. Use single words or short phrases.",
+  "groups": [
+    ["screen recorder", "screen recording", "screencast", "screen capture", "obs"],
+    ["dictation", "dictate", "dictating", "speech to text", "speech recognition", "transcription", "voice typing"],
+    ["text to speech", "tts", "speech synthesis"],
+    ["pdf", "pdf reader", "pdf viewer"],
+    ["terminal", "terminal emulator", "tty"],
+    ["editor", "ide"],
+    ["password manager", "vault"],
+    ["database", "db"],
+    ["kubernetes", "k8s"],
+    ["scraper", "scraping", "crawler", "crawling"],
+    ["notes", "note taking"],
+    ["language", "lang"],
+    ["self hosted", "selfhosted", "homelab"],
+    ["ai agent", "agentic"],
+    ["postgres", "postgresql"],
+    ["macos", "mac", "osx"]
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "@akalstack/newfound",
+  "version": "0.1.0",
+  "description": "Find new tools while they're still new. MCP server and agent skill for finding new and trending GitHub tools, by name or by need.",
+  "license": "MIT",
+  "author": "Akalstack",
+  "homepage": "https://github.com/akalstack/newfound#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akalstack/newfound.git"
+  },
+  "bugs": {
+    "url": "https://github.com/akalstack/newfound/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "newfound": "dist/newfound-mcp.mjs"
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "agent-skill",
+    "claude-code",
+    "cursor",
+    "github",
+    "trending",
+    "new-tools"
+  ],
+  "scripts": {
+    "collect": "tsx src/collector/main.ts",
+    "lists": "tsx src/collector/lists-main.ts",
+    "data:pull": "scripts/data-branch.sh pull",
+    "bundle": "tsx scripts/build.ts",
+    "site": "tsx src/site/build.ts",
+    "site:preview": "tsx scripts/preview.ts",
+    "mcp": "tsx src/mcp/server.ts",
+    "cli": "tsx src/cli/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run bundle",
+    "prepublishOnly": "npm run check"
+  },
+  "devDependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "minisearch": "^7.3.0",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}

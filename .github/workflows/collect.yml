@@ -1,0 +1,50 @@
+name: Collect
+on:
+  schedule:
+    # Off the hour, because GitHub delays or skips schedules at busy times.
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      readme:
+        description: Also refresh the list in the README
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: scripts/data-branch.sh pull --allow-missing
+      - name: Collect
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        # The workflow token allows 1,000 REST requests an hour.
+        run: npm run collect -- --enrich-max 800 --history-max 700
+      - name: Set commit author
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - run: scripts/data-branch.sh push
+      - name: Refresh the README list once a day
+        if: github.ref == 'refs/heads/main'
+        env:
+          FORCE: ${{ inputs.readme }}
+        run: |
+          today=$(date -u +%F)
+          if [ "$FORCE" != "true" ] && grep -q "As of $today" README.md; then exit 0; fi
+          npm run lists -- --readme
+          git diff --quiet -- README.md && exit 0
+          git commit -m "Refresh the list of rising tools" -- README.md
+          git pull --rebase origin main
+          git push origin HEAD:main

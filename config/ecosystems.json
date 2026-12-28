@@ -1,0 +1,29 @@
+{
+  "about": "github: GitHub's language field. topics: repository topics. words: matched in the description after for/in/with/using, so 'a CLI for Laravel' counts.",
+  "ecosystems": {
+    "rust": { "github": ["Rust"], "topics": ["rust"], "words": ["rust"] },
+    "go": { "github": ["Go"], "topics": ["golang", "go"], "words": ["golang", "go"] },
+    "typescript": { "github": ["TypeScript"], "topics": ["typescript"], "words": ["typescript"] },
+    "javascript": { "github": ["JavaScript"], "topics": ["javascript", "nodejs"], "words": ["javascript", "node.js"] },
+    "python": { "github": ["Python", "Jupyter Notebook"], "topics": ["python", "python3"], "words": ["python"] },
+    "php": { "github": ["PHP"], "topics": ["php"], "words": ["php"] },
+    "laravel": { "github": [], "topics": ["laravel", "laravel-package", "filament", "livewire"], "words": ["laravel"] },
+    "ruby": { "github": ["Ruby"], "topics": ["ruby", "rails", "ruby-on-rails"], "words": ["ruby", "rails"] },
+    "java": { "github": ["Java"], "topics": ["java", "spring-boot"], "words": ["java"] },
+    "kotlin": { "github": ["Kotlin"], "topics": ["kotlin"], "words": ["kotlin"] },
+    "swift": { "github": ["Swift"], "topics": ["swift", "swiftui"], "words": ["swift", "swiftui"] },
+    "c": { "github": ["C"], "topics": ["c"], "words": [] },
+    "cpp": { "github": ["C++"], "topics": ["cpp", "cplusplus"], "words": ["c++"] },
+    "csharp": { "github": ["C#"], "topics": ["csharp", "dotnet"], "words": ["c#", ".net"] },
+    "zig": { "github": ["Zig"], "topics": ["zig", "ziglang"], "words": ["zig"] },
+    "blood": { "github": ["Blood"], "topics": ["blood", "blood-lang", "bloodlang"], "words": ["blood"] },
+    "elixir": { "github": ["Elixir"], "topics": ["elixir", "phoenix"], "words": ["elixir"] },
+    "dart": { "github": ["Dart"], "topics": ["dart", "flutter"], "words": ["dart", "flutter"] },
+    "react": { "github": [], "topics": ["react", "reactjs", "nextjs"], "words": ["react", "next.js"] },
+    "react-native": { "github": [], "topics": ["react-native", "expo"], "words": ["react native", "expo"] },
+    "vue": { "github": ["Vue"], "topics": ["vue", "vuejs", "nuxt"], "words": ["vue", "nuxt"] },
+    "svelte": { "github": ["Svelte"], "topics": ["svelte", "sveltekit"], "words": ["svelte"] },
+    "shell": { "github": ["Shell"], "topics": ["bash", "zsh"], "words": ["bash"] },
+    "lua": { "github": ["Lua"], "topics": ["lua", "neovim-plugin"], "words": ["lua"] }
+  }
+}
