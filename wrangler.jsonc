@@ -1,0 +1,11 @@
+{
+  // The website: ./site-dist served as static assets on Cloudflare Workers, like akalstack.com.
+  // Static asset requests are free and unlimited. Nothing else in this repository needs it.
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "newfound",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "assets": { "directory": "./site-dist", "not_found_handling": "404-page" },
+  // Cloudflare creates the DNS record and certificate for this on the first deploy.
+  "routes": [{ "pattern": "newfound.akalstack.com", "custom_domain": true }]
+}

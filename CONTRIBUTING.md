@@ -35,6 +35,8 @@ npm run check         # types, tests and bundles
 
 `npm run collect` collects from GitHub into `./data`. It uses `GITHUB_TOKEN` or your `gh` login, and takes several minutes and a few thousand API requests the first time.
 
+`npm run site` builds the website from `./data`, and `npm run site:preview` serves it at http://localhost:4173 with the same security headers as the real one.
+
 Run `npm run bundle` after changing code or config, and commit `dist/` and `skills/`. They are committed so that people can install from the repository without a build, and CI checks that they match.
 
 | Folder | What it does |
@@ -42,5 +44,6 @@ Run `npm run bundle` after changing code or config, and commit `dist/` and `skil
 | `src/core` | Text rules, ranking, search and lookup, shared by everything |
 | `src/collector` | GitHub to `data/` |
 | `src/cli`, `src/mcp` | The skill's script and the MCP server |
+| `src/site` | `data/` to a static website in `site-dist/`. Browser code is in `src/site/client` |
 
-Repository text is untrusted. Escape it with `escapeMarkdown` in Markdown, and keep it under `project_text` in answers.
+Repository text is untrusted. Escape it with `escapeMarkdown` in Markdown and the `html` template in pages, and keep it under `project_text` in answers.
