@@ -19,9 +19,10 @@ export function proseLines(readme: string): string[] {
     .replace(/^---\n[\s\S]*?\n---\n/, '')
     .replace(/```[\s\S]*?(```|$)/g, '\n')
     .replace(/<!--[\s\S]*?-->/g, ' ')
-    .replace(/<[^>]{0,2000}>/g, ' ')
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
-    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/<[^<>]{0,2000}>/g, ' ')
+    // Bounded, and never scanning past another "[": a README is untrusted and could be built to be slow to parse.
+    .replace(/!\[[^[\]]{0,500}\]\([^)]{0,1000}\)/g, ' ')
+    .replace(/\[([^[\]]{0,500})\]\([^)]{0,1000}\)/g, '$1')
     .split('\n')
     .map((line) => cleanLine(line.replace(/^\s*(>|[-*+]|\d+\.)\s+/, '').replace(/\[!\w+\]/g, '').replace(/[*_`]{1,3}/g, ''), 400))
     .filter(Boolean);
@@ -125,11 +126,11 @@ const INSTALL =
   /^(?:sudo )?(?:curl\s.*\|\s*(?:sudo )?(?:ba|z)?sh|wget\s.*\|\s*(?:sudo )?(?:ba|z)?sh|irm\s.*\|\s*iex|brew install|npm (?:i|install|create)|npx|pnpm (?:add|dlx|install \S)|yarn (?:global )?add|bun(?:x| add| install -g)|cargo (?:install|add)|pip3? install|pipx install|uv (?:tool install|add|pip install)|uvx|go install|go get|docker (?:run|pull)|composer (?:require|global require|create-project)|gem install|winget install|scoop install|choco install|apt(?:-get)? install|yay -S|paru -S|nix (?:run|profile)|claude (?:mcp add|plugin)|\/plugin )/i;
 
 export function installOf(readme: string): string | null {
-  for (const block of readme.matchAll(/```[^\n]*\n([\s\S]*?)```/g)) {
-    for (const raw of block[1]!.split('\n')) {
-      const line = raw.trim().replace(/^[$>%]\s+/, '');
-      if (INSTALL.test(line) && !line.endsWith('\\')) return cleanLine(line, 240);
-    }
+  let inBlock = false;
+  for (const raw of readme.slice(0, 200_000).split('\n')) {
+    const line = raw.slice(0, 1000).trim().replace(/^[$>%]\s+/, '');
+    if (line.startsWith('```')) inBlock = !inBlock;
+    else if (inBlock && INSTALL.test(line) && !line.endsWith('\\')) return cleanLine(line, 240);
   }
   return null;
 }

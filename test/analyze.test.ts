@@ -63,9 +63,13 @@ test('links stay inside http and the repository', () => {
   expect(startInfo({ ...base, readme: '[Docs](../../../../evil/repo)' }).docs).toBeNull();
 });
 
-test('huge or broken READMEs are handled quickly', () => {
+test.each([
+  ['mixed', '<'.repeat(80_000) + '[a]('.repeat(20_000) + '```'.repeat(999)],
+  ...['<', '[', '![', '`', '```\n', '[a](', '<a ', '<!--', '*', ' ', '\n', 'curl '].map((s) => [JSON.stringify(s), s.repeat(200_000 / s.length)]),
+])('a README built to be slow is handled quickly: %s', (_name, readme) => {
   const started = performance.now();
-  analyze({ repo: 'a/b', description: '', topics: [], language: null, readme: '<'.repeat(80_000) + '[a]('.repeat(20_000) + '```'.repeat(999) });
+  analyze({ repo: 'a/b', description: '', topics: [], language: null, readme });
+  startInfo({ repo: 'a/b', branch: 'main', readmePath: 'README.md', readme, homepage: null, rootEntries: [] });
   expect(performance.now() - started).toBeLessThan(2000);
 });
 
