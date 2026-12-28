@@ -18,6 +18,7 @@ describe('categories', () => {
   test('no match becomes Other instead of being dropped', () => expect(get('someone/mystery').categories).toEqual(['other']));
   test('a tool for a language is not a language', () => {
     expect(tool('x/y', { description: 'Tree-sitter grammar for the Blood programming language' }).categories).not.toContain('languages');
+    expect(tool('x/z', { description: 'Board editor', readme: 'This is a port of the board engine from C++ to the Blood programming language.' }).categories).toEqual(['other']);
   });
   test('Laravel comes from topics and wording, not from the language field', () => {
     expect(tool('x/a', { language: 'PHP', topics: ['laravel'] }).ecosystems).toEqual(['php', 'laravel']);
@@ -26,9 +27,14 @@ describe('categories', () => {
 });
 
 test('maturity statements keep the project\'s own sentence', () => {
-  const found = maturityOf('', '> **X is early pre-alpha.** Do not use them in production. The TLS is unaudited.');
+  const found = maturityOf('', '> **X is early pre-alpha.** Do not use this in production. The TLS is unaudited.');
   expect(found.map((f) => f.label)).toEqual(['not for production', 'pre-alpha', 'unaudited']);
   expect(found[1]!.quote).toBe('X is early pre-alpha.');
+});
+
+test('a warning about one part is not reported for the whole project', () => {
+  const found = maturityOf('', 'It is new. The cryptography is unaudited. Do not use them in production.');
+  expect(found.find((f) => f.label.includes('production'))).toEqual({ label: 'parts not for production', quote: 'The cryptography is unaudited. Do not use them in production.' });
 });
 
 test('speed claims ignore words that only look like speed', () => {

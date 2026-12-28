@@ -39,7 +39,7 @@ Lists, `lookup` and `search` use the same short record. Empty fields are left ou
   "licence": "MIT",
   "first_seen": "2026-12-28T09:55:17.000Z",
   "last_updated": "2026-12-28T09:55:17.000Z",
-  "limits": ["not for production", "pre-alpha"],
+  "limits": ["pre-alpha", "parts not for production"],
   "project_text": { "description": "A stupidly fast language for building anything." }
 }
 ```

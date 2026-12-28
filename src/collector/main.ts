@@ -143,7 +143,7 @@ writeJson(values.out, 'meta.json', {
 });
 writePublicFiles(values.out, tools, now);
 writeLists(values.out, tools, now);
-log(`Wrote ${tools.length} tools, ${Object.keys(excluded).length} excluded, ${gh.requests} requests, ${gh.coreRemaining} core requests left`);
+log(`Wrote ${tools.length} tools, ${Object.keys(excluded).length} excluded, ${gh.requests} requests, ${Number.isFinite(gh.coreRemaining) ? gh.coreRemaining : "unknown"} core requests left`);
 
 function count(list: Tool[], key: (t: Tool) => string): Record<string, number> {
   const out: Record<string, number> = {};

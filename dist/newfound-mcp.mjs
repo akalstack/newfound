@@ -23434,7 +23434,7 @@ var categories_default = {
     { id: "voice-audio", label: "Voice, audio and music", topics: ["speech-to-text", "text-to-speech", "tts", "stt", "asr", "speech-recognition", "speech-synthesis", "voice-dictation", "dictation", "voice-cloning", "voice", "audio", "music", "music-player", "whisper", "transcription"], patterns: ["\u8BED\u97F3|\u97F3\u4E50", "\\b(voice|speech|dictation|transcri\\w+|text-to-speech|tts|audio|music|podcast)\\b"] },
     { id: "video-screen", label: "Video and screen recording", topics: ["screen-recorder", "screen-recording", "video", "video-editor", "video-editing", "obs", "obs-alternative", "live-streaming", "ffmpeg", "video-generation", "video-recording", "remotion"], patterns: ["\u89C6\u9891|\u526A\u8F91", "\\bscreen[- ]?(record\\w*|cast\\w*|capture)\\b", "\\b(video|film|movie|livestream\\w*|live streaming)s?\\b", "\\bobs alternative\\b"] },
     { id: "documents", label: "Documents, PDF and notes", topics: ["pdf", "pdf-viewer", "pdf-reader", "pdf-editor", "ocr", "markdown", "note-taking", "notes", "document", "documents", "docx", "epub", "ebook-reader", "office", "obsidian", "knowledge-base", "pptx", "slides"], patterns: ["\u8BBA\u6587|\u6587\u6863|\u5199\u4F5C|\u5C0F\u8BF4", "\\b(pdf|docx|epub|ocr|e-?book|spreadsheets?|slides?|pptx?|markdown (editor|viewer|reader))\\b", "\\bnote[- ]?(taking|s app)\\b", "\\bdocument (parser|parsing|reader|editor|conversion)\\b"] },
-    { id: "design-graphics", label: "Design, images and 3D", topics: ["design", "design-system", "figma", "image-generation", "image-editor", "graphics", "3d", "threejs", "blender", "cad", "svg", "icons", "fonts", "webgpu", "animation", "gaussian-splatting"], patterns: ["\\b(monospace|motion (graphics|design)|wallpaper|ascii art|logos?|avatars?)\\b", "\\b(figma|image (editor|generation|editing)|photo|illustrat\\w+|icons?|fonts?|typeface|cad|3d|blender|whiteboard|diagrams?|wallpapers?)\\b", "\\bdesign (tool|systems?|editor|canvas)\\b"] },
+    { id: "design-graphics", label: "Design, images and 3D", topics: ["design", "design-system", "figma", "image-generation", "image-editor", "graphics", "3d", "threejs", "blender", "cad", "pcb", "eda", "svg", "icons", "fonts", "webgpu", "animation", "gaussian-splatting"], patterns: ["\\b(monospace|motion (graphics|design)|wallpaper|ascii art|logos?|avatars?)\\b", "\\b(figma|image (editor|generation|editing)|photo|illustrat\\w+|icons?|fonts?|typeface|cad|3d|blender|whiteboard|diagrams?|wallpapers?)\\b", "\\bdesign (tool|systems?|editor|canvas)\\b"] },
     { id: "browsers-automation", label: "Browsers, scraping and automation", topics: ["browser", "web-browser", "browser-automation", "browser-extension", "chrome-extension", "web-scraping", "scraper", "crawler", "playwright", "computer-use", "automation", "headless-browser"], patterns: ["\\b(web browser|browser (automation|extension|engine)|chrome extension|headless browser|scrap(er|ing)|crawler|computer[- ]use)\\b", "\\bbrowser for\\b"] },
     { id: "editors-terminals", label: "Editors and terminals", topics: ["editor", "text-editor", "code-editor", "ide", "terminal-emulator", "terminal-multiplexer", "tmux", "neovim", "vim", "neovim-plugin", "vscode-extension", "vscode", "zed", "terminal"], patterns: ["\\bvisual studio code\\b|\\btext editor\\b", "\\b(terminal (emulator|multiplexer|workspace|app)|(code|text) editor|neovim|vim|vs ?code|tmux|\\bide\\b)\\b"] },
     { id: "local-ai", label: "Local AI and model tooling", topics: ["local-ai", "local-llm", "llm-inference", "inference", "inference-engine", "llama-cpp", "ollama", "mlx", "vllm", "quantization", "fine-tuning", "llm-serving", "gguf", "machine-learning", "deep-learning", "pytorch", "diffusion-models", "foundation-models", "world-model"], patterns: ["\\b(multimodal|text-to-image|foundation) models?\\b|\\bneural (networks?|engine)\\b|\\bkv[- ]?cache\\b|\u5927\u6A21\u578B|\\b\\d+(\\.\\d+)?[bm] (parameter )?model\\b", "\\b(local (ai|llms?|models?)|inference (engine|server|runtime)?|llama\\.cpp|ollama|mlx|quantiz\\w+|fine-?tun\\w+|open[- ]weights?|language models?|diffusion|world models?|on-device ai)\\b"] },
@@ -23629,7 +23629,7 @@ function categorize(input) {
   scored.sort((a, b) => b.score - a.score || a.order - b.order);
   const sure = scored.filter((c) => c.score >= 2);
   if (sure.length) return sure.slice(0, 3).map((c) => c.id);
-  return [scored[0]?.id ?? "other"];
+  return [scored.find((c) => c.id !== "languages")?.id ?? "other"];
 }
 function ecosystemsOf(input) {
   const topics = new Set(input.topics);
@@ -23653,8 +23653,10 @@ function maturityOf(description, readme) {
   const sentences = [description, ...proseLines(readme).slice(0, 120)].flatMap((l) => l.split(/(?<=[.!?])\s+/));
   const found = [];
   for (const [label, pattern] of MATURITY) {
-    const sentence = sentences.find((s) => pattern.test(s));
-    if (sentence) found.push({ label, quote: cleanLine(sentence, 200) });
+    const at = sentences.findIndex((s) => pattern.test(s));
+    if (at < 0) continue;
+    const partial2 = label === "not for production" && /\b(them|these|those)\b/i.test(sentences[at]) && at > 0;
+    found.push(partial2 ? { label: "parts not for production", quote: cleanLine(`${sentences[at - 1]} ${sentences[at]}`, 300) } : { label, quote: cleanLine(sentences[at], 200) });
   }
   return found;
 }

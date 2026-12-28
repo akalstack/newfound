@@ -49,7 +49,8 @@ export function categorize(input: Omit<RepoText, 'readme'> & { intro: string }):
   scored.sort((a, b) => b.score - a.score || a.order - b.order);
   const sure = scored.filter((c) => c.score >= 2);
   if (sure.length) return sure.slice(0, 3).map((c) => c.id);
-  return [scored[0]?.id ?? 'other'];
+  // A passing mention of a language or a compiler does not make a project one.
+  return [scored.find((c) => c.id !== 'languages')?.id ?? 'other'];
 }
 
 export function ecosystemsOf(input: Omit<RepoText, 'readme'>): string[] {
@@ -79,8 +80,13 @@ export function maturityOf(description: string, readme: string): Quote[] {
   const sentences = [description, ...proseLines(readme).slice(0, 120)].flatMap((l) => l.split(/(?<=[.!?])\s+/));
   const found: Quote[] = [];
   for (const [label, pattern] of MATURITY) {
-    const sentence = sentences.find((s) => pattern.test(s));
-    if (sentence) found.push({ label, quote: cleanLine(sentence, 200) });
+    const at = sentences.findIndex((s) => pattern.test(s));
+    if (at < 0) continue;
+    // "Do not use them in production" is about something named just before, not about the whole project.
+    const partial = label === 'not for production' && /\b(them|these|those)\b/i.test(sentences[at]!) && at > 0;
+    found.push(partial
+      ? { label: 'parts not for production', quote: cleanLine(`${sentences[at - 1]} ${sentences[at]}`, 300) }
+      : { label, quote: cleanLine(sentences[at]!, 200) });
   }
   return found;
 }
