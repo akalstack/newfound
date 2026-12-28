@@ -1,6 +1,7 @@
 import { describe, expect, test } from 'vitest';
 import { alternativesOf, analyze, claimsFastOf, installOf, maturityOf, startInfo } from '../src/core/analyze.ts';
 import { excludeReason } from '../src/core/exclude.ts';
+import { hideEmails } from '../src/core/text.ts';
 import { TOOLS, tool } from './fixtures.ts';
 
 const get = (repo: string) => TOOLS.find((t) => t.repo === repo)!;
@@ -79,4 +80,9 @@ describe('exclusions', () => {
   ])('%o', (input, reason) => expect(excludeReason(input)).toBe(reason));
   test('a small new project without forks yet stays', () => expect(excludeReason({ ...base, stars: 60, forks: 0 })).toBeNull());
   test('a tool that makes courses stays', () => expect(excludeReason({ ...base, description: 'Course builder platform' })).toBeNull());
+});
+
+test('contact addresses are not republished, but clone addresses and image names stay', () => {
+  expect(hideEmails('Write to jane.doe+x@mail.example.com.')).toBe('Write to [email].');
+  expect(hideEmails('git clone git@github.com:a/b, logo@2x.png, npx @scope/pkg@1.2.3')).toBe('git clone git@github.com:a/b, logo@2x.png, npx @scope/pkg@1.2.3');
 });

@@ -5,7 +5,7 @@ import watched from '../../config/watched-orgs.json';
 import { analyze, categorize, ecosystemsOf } from '../core/analyze.ts';
 import { excludeReason, suspiciousStars } from '../core/exclude.ts';
 import { cautions, computeGrowth, computeScore, WINDOWS } from '../core/rank.ts';
-import { ageDays, cleanLine, isRepo, safeUrl } from '../core/text.ts';
+import { ageDays, cleanLine, hideEmails, isRepo, safeUrl } from '../core/text.ts';
 import type { Growth, Score, Tool, WindowId } from '../core/types.ts';
 import { discover, floorFor } from './discover.ts';
 import { addHistory, enrich } from './enrich.ts';
@@ -120,6 +120,10 @@ await collectIcons(gh, values.out, jobs, overrides.icons, { coreReserve: Number(
 const snapshots = readSnapshots(values.out);
 const tools = [...byId.values()];
 for (const tool of tools) {
+  tool.description = hideEmails(tool.description);
+  tool.intro = hideEmails(tool.intro);
+  tool.claimsFast &&= hideEmails(tool.claimsFast);
+  for (const m of tool.maturity) m.quote = hideEmails(m.quote);
   const own = snapshots.get(tool.id) ?? [];
   for (const window of WINDOWS) {
     tool.growth[window] = computeGrowth(tool, window, own);

@@ -10,6 +10,11 @@ export function cleanLine(text: string | null | undefined, max = 300): string {
   return chars.length > max ? `${chars.slice(0, max - 1).join('').trimEnd()}…` : flat;
 }
 
+/** READMEs often carry a personal contact address. It does not help anyone choose a tool, so it is not republished. */
+export function hideEmails(text: string): string {
+  return text.replace(/(?<![\w.%+-])(?!git@)[\w.%+-]+@(?:[a-z0-9-]+\.)+(?!png\b|jpe?g\b|webp\b|svg\b|gif\b)[a-z]{2,}\b/gi, '[email]');
+}
+
 /** Escapes untrusted text for one Markdown table cell or paragraph. */
 export function escapeMarkdown(text: string, max = 200): string {
   return cleanLine(text, max)
