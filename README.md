@@ -4,8 +4,6 @@
 
 Newfound is an agent skill and an MCP server that lets Claude Code, Cursor, Codex and other AI agents look up open source tools released after their training data ends. It collects new and trending GitHub repositories about once an hour and searches GitHub live for the rest.
 
-People can browse the same data at [newfound.akalstack.com](https://newfound.akalstack.com).
-
 ## Why
 
 Someone asked their AI agent about "blood language". The agent did not know it and asked what they meant. At that moment [anomalyco/blood](https://github.com/anomalyco/blood) was 16 days old and had about 17,800 stars.
@@ -44,6 +42,15 @@ mkdir -p ~/.agents/skills && cp -R newfound/skills/newfound ~/.agents/skills/   
 ### MCP server
 
 Needs Node 20 or later.
+
+> The npm package is not published yet, so the commands with `@akalstack/newfound` do not work today. Until then, clone this repository and use its server file:
+>
+> ```sh
+> git clone --depth 1 https://github.com/akalstack/newfound
+> claude mcp add --scope user newfound -- node "$PWD/newfound/dist/newfound-mcp.mjs"
+> ```
+>
+> For other clients, use `node` as the command and the full path to that file as its argument.
 
 **Claude Code**
 
@@ -134,7 +141,7 @@ Icons are found automatically: a logo in the README, then a logo file in the rep
 
 - **[Context7](https://github.com/upstash/context7)** gives agents current docs for a library you already know about. Newfound tells them a tool exists. They work well together.
 - **[mcp-github-trending](https://github.com/hetaoBackend/mcp-github-trending)** gives agents GitHub's Trending page, filtered by language and period. It is simpler, and right if that page is what you want. It does not look up names, search by need or keep history.
-- **[Trendshift](https://trendshift.io)** is a polished website for people, with daily rankings and a longer history. Newfound is made for agents first; its website is a plain view of the same data.
+- **[Trendshift](https://trendshift.io)** is a polished website for people, with daily rankings and a longer history. Newfound is made for agents first; it gives them answers instead of a page to read.
 - **[OSS Insight](https://ossinsight.io)** analysed billions of GitHub events. It shut down on 4 December 2026 and is now an archive.
 
 ## Develop
