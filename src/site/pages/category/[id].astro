@@ -1,12 +1,14 @@
 ---
-import { categories, categoryIndexed, inCategory, labels, top, updated, type CategoryCount } from '../../data.ts';
+import { categories, categoryIndexed, inCategory, labels, newestOf, top, updated, type CategoryCount } from '../../data.ts';
 import Layout from '../../layouts/layout.astro';
+import { ageOf } from '../../row.ts';
 import { CategoryPage } from '../../views/list.tsx';
 
 export const getStaticPaths = () => categories.map((c) => ({ params: { id: c.id }, props: c }));
 const { id, label, count } = Astro.props as CategoryCount;
+const newest = newestOf(inCategory(id));
 ---
 
-<Layout path={`category/${id}/`} title={`New GitHub tools: ${label} | Newfound`} description={`New and trending open source tools for ${label.toLowerCase()}, with stars, growth, age and known limits.`} index={categoryIndexed({ id, count })}>
-  <CategoryPage id={id} rows={top(inCategory(id), 60)} total={count} categories={categories} labels={labels} updated={updated} />
+<Layout path={`category/${id}/`} title={`New GitHub tools: ${label} | Newfound`} description={`New and trending open source tools for ${label.toLowerCase()}, with stars, growth, age and known limits.`} index={categoryIndexed({ id, count })} age={ageOf(newest.b, updated)}>
+  <CategoryPage id={id} rows={top(inCategory(id), 60)} newest={newest} total={count} categories={categories} labels={labels} updated={updated} />
 </Layout>

@@ -1,6 +1,7 @@
 ---
+import { ages } from '../data.ts';
 import Layout from '../layouts/layout.astro';
 import { NotFound } from '../views/list.tsx';
 ---
 
-<Layout path="404.html" title="Page not found | Newfound" description="This page does not exist." index={false}><NotFound /></Layout>
+<Layout path="404.html" title="Page not found | Newfound" description="This page does not exist." index={false}><NotFound ages={ages} /></Layout>

@@ -18,5 +18,6 @@ createServer((req, res) => {
   }
   if (!res.hasHeader('content-type')) res.setHeader('content-type', TYPES[extname(file)] ?? 'application/octet-stream');
   res.writeHead(found ? 200 : 404);
-  createReadStream(file).pipe(res);
+  // A rebuild can remove the file while it is being read. End that request, not the preview.
+  createReadStream(file).on('error', () => res.destroy()).pipe(res);
 }).listen(port, '127.0.0.1', () => console.log(`Preview ready on http://localhost:${port}`));

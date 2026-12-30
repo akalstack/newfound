@@ -1,54 +1,95 @@
-import { SparkDot, BirthLine } from '@/components/birth-line';
+import { TriangleAlertIcon } from 'lucide-react';
+import { LifeLine } from '@/components/life-line';
 import { ToolIcon } from '@/components/tool-icon';
-import { Badge } from '@/components/ui/badge';
-import { Card } from '@/components/ui/card';
-import { age, n, nameOf, ownerOf, signed, WINDOW_LABELS, type Row, type WindowIndex } from '@/row';
+import { cn } from '@/lib/utils';
+import { ageOf, ageParts, n, nameOf, ownerOf, signed, WINDOW_LABELS, type Row, type WindowIndex } from '@/row';
 
-const COLUMNS = 'md:grid-cols-[2.75rem_minmax(0,1fr)_13rem_7rem] lg:grid-cols-[2.75rem_minmax(0,1fr)_16rem_8rem]';
+interface Shared { updated: string; labels: Record<string, string> }
 
-export function ToolRow({ row, window, updated, labels }: { row: Row; window: WindowIndex; updated: string; labels: Record<string, string> }) {
+/** The link covers its whole entry, so the entry is one large target. The entry needs `relative`. */
+function ToolLink({ row, className }: { row: Row; className?: string }) {
+  return <a href={`/tool/${row.r}/`} className={cn('wrap-anywhere decoration-2 underline-offset-3 group-hover:underline after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:outline-3 focus-visible:after:outline-ink', className)}>{nameOf(row.r)}</a>;
+}
+
+export function AgeText({ row, updated, className }: { row: Row; updated: string; className?: string }) {
+  const [number, unit] = ageParts(row.b, updated);
+  return <p className="whitespace-nowrap"><span className={cn('numeral', className)}>{number}</span> <span className="text-[0.9375rem] leading-none">{unit}<span className="sr-only"> old</span></span></p>;
+}
+
+function Gain({ row, window, className }: { row: Row; window: WindowIndex; className?: string }) {
   return (
-    <li className={`relative grid grid-cols-[2.75rem_minmax(0,1fr)_auto] gap-x-4 gap-y-1 px-4 py-4 transition-colors hover:bg-white/[0.035] has-[a:focus-visible]:bg-white/[0.035] sm:px-5 md:items-center md:gap-x-6 ${COLUMNS}`}>
-      <ToolIcon row={row} />
-      <div className="min-w-0 self-center max-md:contents">
-        <h3 className="flex min-w-0 flex-col justify-center leading-snug font-semibold tracking-[-0.01em] sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-start sm:gap-x-2 max-md:self-center">
-          {/* The link covers the whole row, so the row is one large target. */}
-          <a href={`/tool/${row.r}/`} className="min-w-0 wrap-anywhere after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:-outline-offset-2 focus-visible:after:outline-ring">{nameOf(row.r)}</a>
-          <span className="min-w-0 truncate text-sm font-normal tracking-normal text-muted-foreground">{ownerOf(row.r)}</span>
-        </h3>
-        <div className="min-w-0 max-md:col-span-3 max-md:row-start-2 max-md:mt-1">
-          <p className="line-clamp-2 md:mt-0.5 text-[0.9375rem] leading-normal text-muted-foreground wrap-anywhere">{row.d || 'No description.'}</p>
-          <ul className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[0.8125rem]">
-            <li>{labels[row.c[0]!] ?? 'Other'}</li>
-            <li className="text-muted-foreground">{age(row.b, updated)}</li>
-            {row.l.slice(0, 2).map((l) => (
-              <li key={l}><Badge variant="outline" className="border-spark/35 text-[#ffc966]">{l}</Badge></li>
-            ))}
-          </ul>
+    <p className={cn('text-[0.9375rem] leading-snug', className)}>
+      <strong className="text-lg font-bold">{signed(row.g[window])}</strong> <span className="whitespace-nowrap">{row.x[window] ? 'estimated, ' : ''}in {WINDOW_LABELS[window]}</span>
+    </p>
+  );
+}
+
+function Limits({ row }: { row: Row }) {
+  if (!row.l.length) return null;
+  return <span className="inline-flex items-baseline gap-1 font-semibold"><TriangleAlertIcon aria-hidden="true" className="size-3.5 shrink-0 translate-y-0.5" />{row.l.slice(0, 2).join(', ')}</span>;
+}
+
+/** The newest tools: few, large, with the age first. */
+export function FirstDayList({ rows, updated, labels }: Shared & { rows: Row[] }) {
+  return (
+    <ol className="grid gap-x-14 gap-y-9 lg:grid-cols-2">
+      {rows.map((row) => (
+        <li key={row.r} className="group relative grid grid-cols-[4.75rem_minmax(0,1fr)] gap-x-4 sm:grid-cols-[7.5rem_minmax(0,1fr)]">
+          <div><AgeText row={row} updated={updated} className="block text-[3.75rem] sm:text-[5.25rem]" /></div>
+          <div className="min-w-0">
+            <div className="flex items-start gap-3">
+              <ToolIcon row={row} />
+              <div className="min-w-0 leading-tight">
+                <h3 className="text-xl font-bold sm:text-2xl"><ToolLink row={row} /></h3>
+                <p className="truncate text-[0.9375rem]">{ownerOf(row.r)}</p>
+              </div>
+            </div>
+            <p className="mt-2 line-clamp-2 max-w-[60ch] leading-snug wrap-anywhere">{row.d || 'No description.'}</p>
+            <p className="mt-1.5 flex flex-wrap gap-x-4 text-[0.9375rem]"><span className="font-bold">{n(row.s)} stars</span><span>{labels[row.c[0]!] ?? 'Other'}</span><Limits row={row} /></p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** Older tools take less room: no description, more columns. */
+export function EarlierList({ rows, updated }: { rows: Row[]; updated: string }) {
+  return (
+    <ol className="grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+      {rows.map((row) => (
+        <li key={row.r} className="group relative flex min-h-11 items-center gap-3">
+          <ToolIcon row={row} />
+          <div className="min-w-0 leading-snug">
+            <h3 className="truncate font-bold"><ToolLink row={row} /></h3>
+            <p className="text-[0.9375rem] text-soft">{ageParts(row.b, updated).join(' ')} old, {signed(row.g[1])} in 7 days</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+export function ToolRow({ row, window, updated, labels, swatch = true }: Shared & { row: Row; window: WindowIndex; swatch?: boolean }) {
+  return (
+    <li className="group relative grid grid-cols-[4.25rem_minmax(0,1fr)] gap-x-4 sm:grid-cols-[6.5rem_minmax(0,1fr)] md:grid-cols-[6.5rem_minmax(0,1fr)_11rem_8rem] md:gap-x-6 lg:grid-cols-[6.5rem_minmax(0,1fr)_16rem_8.5rem]">
+      <div data-age={swatch ? ageOf(row.b, updated) : undefined} className={cn('pt-4.5 pb-4', swatch && 'px-2 sm:px-3')}><AgeText row={row} updated={updated} className="block text-[2.25rem] sm:text-[2.75rem]" /></div>
+      <div className="flex min-w-0 gap-3.5 pt-3.5 pb-4.5">
+        <ToolIcon row={row} className="max-sm:hidden" />
+        <div className="min-w-0">
+          <h3 className="leading-tight"><ToolLink row={row} className="text-lg font-bold" /> <span className="text-[0.9375rem] text-soft">{ownerOf(row.r)}</span></h3>
+          <p className="mt-1 line-clamp-2 max-w-[62ch] leading-snug wrap-anywhere">{row.d || 'No description.'}</p>
+          <p className="mt-1.5 flex flex-wrap gap-x-4 text-[0.9375rem] text-soft"><span>{labels[row.c[0]!] ?? 'Other'}</span><Limits row={row} /></p>
+          <Gain row={row} window={window} className="mt-1 md:hidden" />
         </div>
       </div>
-      <BirthLine row={row} updated={updated} className="max-md:hidden" />
-      <p className="text-right text-[0.8125rem] leading-snug text-muted-foreground max-md:col-start-3 max-md:row-start-1 max-md:self-center">
-        <strong className="block text-lg leading-tight font-bold tracking-[-0.01em] text-foreground">{signed(row.g[window])}</strong>
-        <span className="block md:sr-only">in {WINDOW_LABELS[window]}</span>
-        {row.x[window] ? <span className="block">estimated</span> : null}
-        <span className="block max-md:sr-only">{n(row.s)} stars</span>
-      </p>
+      <LifeLine row={row} updated={updated} className="self-center max-md:hidden" />
+      <div className="self-center text-right max-md:hidden"><Gain row={row} window={window} className="[&>strong]:block" /><p className="text-[0.9375rem] text-soft">{n(row.s)} stars</p></div>
     </li>
   );
 }
 
-export function ToolList({ rows, window = 1, updated, labels, id }: { rows: Row[]; window?: WindowIndex; updated: string; labels: Record<string, string>; id?: string }) {
-  return (
-    <Card id={id} className="block py-0">
-      <div aria-hidden="true" className={`hidden items-center gap-x-6 border-b px-5 py-2.5 text-[0.8125rem] text-muted-foreground md:grid ${COLUMNS}`}>
-        <span className="col-span-2">Tool</span>
-        <span className="flex justify-between gap-2"><span className="flex items-center gap-1.5"><SparkDot />created</span><span>stars a day<span className="max-lg:hidden">, last 30 days</span></span></span>
-        <span className="text-right">Last {WINDOW_LABELS[window]}</span>
-      </div>
-      <ol className="divide-y">
-        {rows.map((r) => <ToolRow key={r.r} row={r} window={window} updated={updated} labels={labels} />)}
-      </ol>
-    </Card>
-  );
+/** In mixed lists every row carries its own age colour, so the left edge reads as a scale of how new things are. */
+export function ToolList({ rows, window = 1, updated, labels, swatch }: Shared & { rows: Row[]; window?: WindowIndex; swatch?: boolean }) {
+  return <ol className={swatch === false ? '-mt-3.5 grid' : 'grid gap-0.5'}>{rows.map((r) => <ToolRow key={r.r} row={r} window={window} updated={updated} labels={labels} swatch={swatch} />)}</ol>;
 }

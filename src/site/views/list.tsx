@@ -1,76 +1,80 @@
-import type { BrowseProps } from '@/components/browse';
-import { Browse } from '@/components/browse';
-import { Directory, SectionTitle } from '@/components/directory';
+import type { ReactNode } from 'react';
+import { AgeLinks } from '@/components/age-links';
+import { Browse, type BrowseProps } from '@/components/browse';
+import { Directory } from '@/components/directory';
 import { Island } from '@/components/island';
+import { SearchForm } from '@/components/search-form';
 import { ToolList } from '@/components/tool-list';
 import { buttonVariants } from '@/components/ui/button';
-import type { CategoryCount } from '@/data';
+import type { AgeCount, CategoryCount } from '@/data';
 import { cn } from '@/lib/utils';
-import { n, type Row } from '@/row';
-import { SearchForm } from './home.tsx';
+import { ageOf, ageParts, n, nameOf, type Row } from '@/row';
 
-export const PAGE_CLASS = 'mx-auto max-w-[74rem] px-4 pt-8 pb-20 sm:pt-12 sm:pb-28';
-const TITLE = 'text-3xl leading-[1.08] font-extrabold tracking-[-0.03em] text-balance sm:text-[2.75rem]';
+export const TITLE = 'heading text-[2.125rem] text-balance sm:text-[3.25rem]';
 interface Shared { categories: CategoryCount[]; labels: Record<string, string>; updated: string }
 
 export function Crumbs({ links }: { links: [string, string][] }) {
   return (
-    <nav aria-label="Breadcrumb" className="mb-3 text-sm">
-      <ol className="flex flex-wrap items-center">
-        {links.map(([href, label]) => (
-          <li key={href} className="flex items-center text-muted-foreground after:mx-2.5 after:text-white/30 after:content-['/'] last:after:hidden">
-            <a href={href} className="inline-flex min-h-11 items-center transition-colors hover:text-foreground sm:min-h-8">{label}</a>
-          </li>
+    <nav aria-label="Breadcrumb">
+      <ol className="flex flex-wrap items-center gap-x-2">
+        {links.map(([href, label], i) => (
+          <li key={href} className={cn('flex items-center gap-2', i === 0 && 'max-sm:hidden')}>{i > 0 && <span aria-hidden="true" className={cn(i === 1 && 'max-sm:hidden')}>/</span>}<a href={href} className="text-link inline-flex min-h-11 items-center">{label}</a></li>
         ))}
       </ol>
     </nav>
   );
 }
 
-export function BrowsePage({ rows, ecosystems, total, categories, labels, updated }: Shared & { rows: Row[]; ecosystems: [string, string][]; total: number }) {
-  const props: BrowseProps = { total, ecosystems, categories: categories.map((c) => [c.id, c.label, c.count]) };
+function Categories({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <div className={PAGE_CLASS}>
-      <h1 className={cn(TITLE, 'mb-6')}>Browse new tools</h1>
-      <noscript><p className="mb-6 text-muted-foreground">Search and filters need JavaScript. These are the current top {rows.length}, and every category below has its own page.</p></noscript>
+    <section aria-labelledby="categories" className="py-16 sm:py-24">
+      <h2 id="categories" className="heading mb-5 text-[1.75rem] sm:text-4xl">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+export function BrowsePage({ rows, ecosystems, total, ages, categories, labels, updated }: Shared & { rows: Row[]; ecosystems: [string, string][]; total: number; ages: AgeCount[] }) {
+  const props: BrowseProps = { total, ages, ecosystems, categories: categories.map((c) => [c.id, c.label, c.count]) };
+  return (
+    <div className="wrap-page pt-3 sm:pt-6">
+      <h1 className={cn(TITLE, 'mb-5 sm:mb-7')}>Browse new tools</h1>
+      <noscript><p className="mb-6 max-w-[70ch] text-lg leading-snug">Search and filters need JavaScript. These are the current top {rows.length}, and every category below has its own page.</p></noscript>
       <Island id="browse" component={Browse} props={props} />
       <div id="first-tools"><ToolList rows={rows} updated={updated} labels={labels} /></div>
       <div id="more" />
-      <section aria-labelledby="categories" className="mt-20">
-        <SectionTitle id="categories">Categories</SectionTitle>
-        <div className="mt-5"><Directory categories={categories} /></div>
-      </section>
+      <Categories title="Categories"><Directory categories={categories} /></Categories>
     </div>
   );
 }
 
-export function CategoryPage({ id, rows, total, categories, labels, updated }: Shared & { id: string; rows: Row[]; total: number }) {
+export function CategoryPage({ id, rows, newest, total, categories, labels, updated }: Shared & { id: string; rows: Row[]; newest: Row; total: number }) {
   return (
-    <div className={PAGE_CLASS}>
-      <Crumbs links={[['/', 'Newfound'], ['/browse/', 'Browse']]} />
-      <div className="mb-8 flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
-        <div>
-          <h1 className={TITLE}>{labels[id]}</h1>
-          <p className="mt-3 max-w-[60ch] text-lg leading-relaxed text-muted-foreground">{total > rows.length ? `The top ${rows.length} of ${n(total)}` : `All ${n(total)}`} new tools, by growth over 7 days and project health.</p>
+    <>
+      <div data-age={ageOf(newest.b, updated)} className="pt-1 pb-9 sm:pb-12">
+        <div className="wrap-page">
+          <Crumbs links={[['/', 'Newfound'], ['/browse/', 'Browse']]} />
+          <h1 className={cn(TITLE, 'mt-2')}>{labels[id]}</h1>
+          <p className="mt-4 max-w-[62ch] text-lg leading-snug">The newest here is <a href={`/tool/${newest.r}/`} className="text-link font-bold wrap-anywhere">{nameOf(newest.r)}</a>, {ageParts(newest.b, updated).join(' ')} old. {total > rows.length ? `Below are the top ${rows.length} of ${n(total)}` : `Below are all ${n(total)}`}, by growth over 7 days and project health.</p>
+          <a data-js href={`/browse/?category=${id}`} className={cn(buttonVariants({ variant: 'outline' }), 'mt-6 max-sm:w-full')}>Search and filter these</a>
         </div>
-        <a data-js href={`/browse/?category=${id}`} className={cn(buttonVariants({ variant: 'outline' }), 'h-11 px-5 text-base max-sm:w-full')}>Search and filter these</a>
       </div>
-      <ToolList rows={rows} updated={updated} labels={labels} />
-      <section aria-labelledby="categories" className="mt-20">
-        <SectionTitle id="categories">Other categories</SectionTitle>
-        <div className="mt-5"><Directory categories={categories} current={id} /></div>
-      </section>
-    </div>
+      <div className="wrap-page pt-6">
+        <ToolList rows={rows} updated={updated} labels={labels} />
+        <Categories title="Other categories"><Directory categories={categories} current={id} /></Categories>
+      </div>
+    </>
   );
 }
 
-export function NotFound() {
+export function NotFound({ ages }: { ages: AgeCount[] }) {
   return (
-    <div className={cn(PAGE_CLASS, 'sm:pt-24')}>
-      <h1 className={TITLE}>This page isn't here</h1>
-      <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted-foreground">Newfound keeps tools for a year and drops ones that stop growing, so a tool page can go away.</p>
-      <SearchForm className="mt-8 max-w-lg" />
-      <a href="/browse/" className="mt-3 inline-flex min-h-11 items-center text-blue-light underline-offset-4 hover:underline">Browse all tools</a>
+    <div className="wrap-page pt-10 pb-20 sm:pt-20">
+      <h1 className={TITLE}>This page isn’t here</h1>
+      <p className="mt-4 max-w-[52ch] text-lg leading-snug">Newfound keeps tools for a year and drops ones that stop growing, so a tool page can go away.</p>
+      <SearchForm className="mt-7 max-w-xl" />
+      <h2 className="mt-14 mb-3 text-lg font-bold">Or start from an age</h2>
+      <AgeLinks counts={ages} />
     </div>
   );
 }

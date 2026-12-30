@@ -24,17 +24,17 @@ const SETUPS: { id: string; label: string; steps: { title: string; code: string 
 
 export function Setup() {
   return (
-    <Tabs defaultValue={SETUPS[0]!.id} className="gap-4">
-      <TabsList data-js aria-label="Agent" className="w-full group-data-horizontal/tabs:h-13 sm:group-data-horizontal/tabs:h-10">
+    <Tabs defaultValue={SETUPS[0]!.id}>
+      <TabsList data-js aria-label="Agent">
         {SETUPS.map((s) => <TabsTrigger key={s.id} value={s.id}>{s.label}</TabsTrigger>)}
       </TabsList>
       {SETUPS.map((s) => (
-        <TabsContent key={s.id} value={s.id} keepMounted>
+        <TabsContent key={s.id} value={s.id} keepMounted className="pt-5">
           <h3 data-panel-name className="sr-only">{s.label}</h3>
-          <div className="grid gap-4">
+          <div className="grid gap-5">
             {s.steps.map((step) => (
               <div key={step.title} className="min-w-0">
-                <h4 className="mb-2 font-medium text-muted-foreground">{step.title}</h4>
+                <h4 className="mb-1.5 font-semibold">{step.title}</h4>
                 <CodeBlock code={step.code} />
               </div>
             ))}

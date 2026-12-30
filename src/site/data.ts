@@ -5,7 +5,7 @@ import { categoryLabel, CATEGORY_IDS, PROJECT } from '../core/config.ts';
 import { cleanLine, DAY_MS, isoDay } from '../core/text.ts';
 import type { Tool } from '../core/types.ts';
 import { describe } from '../core/view.ts';
-import { DAYS, type Row } from './row.ts';
+import { ageOf, AGES, DAYS, type Age, type Row } from './row.ts';
 
 /** Everything the pages and the plain files are built from. Read once per build. */
 export const SITE = PROJECT.siteUrl;
@@ -43,6 +43,13 @@ export const inCategory = (id: string): Tool[] => members.get(id) ?? [];
 export interface CategoryCount { id: string; label: string; count: number }
 export const categories: CategoryCount[] = CATEGORY_IDS.map((id) => ({ id, label: categoryLabel(id), count: inCategory(id).length })).filter((c) => c.count);
 export const labels: Record<string, string> = Object.fromEntries(categories.map((c) => [c.id, c.label]));
+
+/** Tools of one age, best score first. */
+export const ofAge = (age: Age): Tool[] => tools.filter((t) => ageOf(rowOf(t).b, updated) === age);
+export interface AgeCount { age: Age; count: number }
+export const ages: AgeCount[] = AGES.map((a) => ({ age: a.id, count: ofAge(a.id).length }));
+/** The last created tool of a list. */
+export const newestOf = (list: Tool[]): Row => list.map(rowOf).reduce((a, b) => (b.b > a.b ? b : a));
 
 /** Only pages with enough of their own content are offered to search engines. */
 export const worthIndexing = (t: Tool) => t.stars >= 500 && t.description.length >= 30 && t.intro.length >= 120 && t.start !== null;

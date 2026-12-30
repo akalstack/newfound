@@ -1,8 +1,8 @@
 @import "tailwindcss" source("..");
 @import "tw-animate-css";
 
-/* The site is always dark, like akalstack.com. The class on <html> turns on the shadcn dark variants. */
-@custom-variant dark (&:is(.dark *));
+/* Light and dark follow the system. Both are designed: light fades like a drying colour, dark like a cooling ember. */
+@custom-variant dark (@media (prefers-color-scheme: dark));
 
 /* The state variants shadcn components use, copied from shadcn/tailwind.css so the site does not need the whole CLI. */
 @custom-variant data-active {
@@ -16,114 +16,175 @@
     @slot;
   }
 }
-@custom-variant data-vertical {
-  &:where([data-orientation="vertical"]) {
-    @slot;
-  }
-}
 
+/* Anybody has a width axis: ages are set narrow, so three digits fit where one does, and headings wide. */
 @font-face {
-  font-family: Jakarta;
-  src: url("@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");
-  font-weight: 200 800;
+  font-family: Anybody;
+  src: url("@fontsource-variable/anybody/files/anybody-latin-standard-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 50% 150%;
   font-display: swap;
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: Jakarta;
-  src: url("@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-ext-wght-normal.woff2") format("woff2");
-  font-weight: 200 800;
+  font-family: Anybody;
+  src: url("@fontsource-variable/anybody/files/anybody-latin-ext-standard-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 50% 150%;
   font-display: swap;
   unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0, U+2C60-2C7F, U+A720-A7FF;
 }
-/* Arial with the same measurements, so text does not move when the web font arrives. */
 @font-face {
-  font-family: "Jakarta fallback";
+  font-family: Schibsted;
+  src: url("@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: Schibsted;
+  src: url("@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-ext-wght-normal.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Arial with the same measurements, so text does not move when the web fonts arrive. */
+@font-face {
+  font-family: "Anybody fallback";
+  src: local("Arial Bold"), local("Arial");
+  ascent-override: 79%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Schibsted fallback";
   src: local("Arial");
-  size-adjust: 104.98%;
-  ascent-override: 98.88%;
-  descent-override: 21.15%;
+  size-adjust: 92.7%;
+  ascent-override: 105.7%;
+  descent-override: 28%;
   line-gap-override: 0%;
 }
 
 @theme inline {
-  --font-sans: Jakarta, "Jakarta fallback", system-ui, sans-serif;
-  --font-heading: var(--font-sans);
-  --color-spark: var(--spark);
-  --color-blue-light: var(--blue-light);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --color-foreground: var(--foreground);
+  --font-sans: Schibsted, "Schibsted fallback", system-ui, sans-serif;
+  --font-display: Anybody, "Anybody fallback", system-ui, sans-serif;
+  --color-day: var(--day);
+  --color-week: var(--week);
+  --color-month: var(--month);
+  --color-year: var(--year);
+  --color-field: var(--field);
+  --color-page: var(--background);
+  --color-ink: var(--foreground);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  /* shadcn names */
   --color-background: var(--background);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-foreground: var(--foreground);
+  --color-popover: var(--background);
+  --color-popover-foreground: var(--foreground);
+  --color-ring: var(--foreground);
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
 }
 
-/* Akalstack palette, the same values as akalstack.com: Ink background, Royal blue primary, Kunyit spark. */
+/*
+ * One colour, and it only ever means age. New leaves on many trees open pink and lose it as they grow; a tool here
+ * does the same: full colour on its first day, then paler, then the colour of the page.
+ */
 :root {
-  color-scheme: dark;
-  --radius: 0.625rem;
-  --background: #0b1120;
-  --foreground: #f6f6fb;
-  --card: #121a30;
-  --card-foreground: #f6f6fb;
-  --popover: #121a30;
-  --popover-foreground: #f6f6fb;
-  --primary: #2f5bea;
-  --primary-foreground: #ffffff;
-  --secondary: #1a2440;
-  --secondary-foreground: #f6f6fb;
-  --muted: #1a2440;
-  --muted-foreground: #a3acc4;
-  --accent: #1a2440;
-  --accent-foreground: #f6f6fb;
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: rgb(255 255 255 / 9%);
-  --input: rgb(255 255 255 / 14%);
-  --ring: #7b9bff;
-  --blue-light: #7b9bff;
-  --spark: #f5a524;
+  color-scheme: light dark;
+  --background: #ece7ea;
+  --foreground: #2a1119;
+  --soft: #674a55;
+  --line: rgb(42 17 25 / 22%);
+  --field: #fffbfc;
+  --day: #ff5d78;
+  --week: #ff9aa6;
+  --month: #f4c3c9;
+  --year: #d9ced4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #21171c;
+    --foreground: #fdeff1;
+    --soft: #cbafb7;
+    --line: rgb(253 239 241 / 24%);
+    --field: #150d11;
+    --day: #b3203f;
+    --week: #7f2439;
+    --month: #542634;
+    --year: #392a31;
+  }
 }
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-line;
   }
   html {
     @apply font-sans;
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 1.5rem;
     -webkit-tap-highlight-color: transparent;
   }
   body {
-    @apply bg-background text-foreground tabular-nums;
+    @apply bg-page text-ink;
     overflow-wrap: break-word;
   }
 }
 
-/* Keyboard focus is always visible, in the brand's light blue. */
+/* Focus is an ink ring, which stands out on every age colour in both themes. */
 :focus-visible {
-  outline: 2px solid var(--ring);
+  outline: 3px solid var(--foreground);
   outline-offset: 2px;
+}
+
+@layer components {
+  /* The surface of one age. Quiet text turns to full ink on the strong colours to stay readable. */
+  [data-age="day"] {
+    background-color: var(--day);
+    --soft: var(--foreground);
+  }
+  [data-age="week"] {
+    background-color: var(--week);
+    --soft: var(--foreground);
+  }
+  [data-age="month"] {
+    background-color: var(--month);
+    --soft: var(--foreground);
+  }
+  [data-age="year"] {
+    background-color: var(--year);
+    --soft: var(--foreground);
+  }
+}
+
+@utility wrap-page {
+  margin-inline: auto;
+  width: min(100% - 2.5rem, 76rem);
+}
+@utility heading {
+  font-family: var(--font-display);
+  font-weight: 750;
+  font-stretch: 108%;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+@utility numeral {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-stretch: 72%;
+  line-height: 0.82;
+  letter-spacing: -0.02em;
+}
+@utility text-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  &:hover {
+    text-decoration-thickness: 3px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

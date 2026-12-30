@@ -4,7 +4,7 @@ import type { Tool } from '../../../../core/types.ts';
 import { describe } from '../../../../core/view.ts';
 import { inCategory, labels, rowOf, tools, top, updated, worthIndexing } from '../../../data.ts';
 import Layout from '../../../layouts/layout.astro';
-import { n, nameOf, ownerOf } from '../../../row.ts';
+import { ageOf, n, nameOf, ownerOf } from '../../../row.ts';
 import { ToolPage } from '../../../views/tool.tsx';
 
 export const getStaticPaths = () => tools.map((tool) => ({ params: { owner: ownerOf(tool.repo), name: nameOf(tool.repo) }, props: { tool } }));
@@ -15,7 +15,7 @@ const text = describe(tool);
 const description = `${text ? `${text} ` : ''}${n(tool.stars)} stars, ${formatAge(tool.createdAt, new Date(updated))} old.`;
 ---
 
-<Layout path={`tool/${tool.repo}/`} title={`${nameOf(tool.repo)} by ${ownerOf(tool.repo)}: stars, growth and limits | Newfound`} description={description} index={worthIndexing(tool)}>
+<Layout path={`tool/${tool.repo}/`} title={`${nameOf(tool.repo)} by ${ownerOf(tool.repo)}: stars, growth and limits | Newfound`} description={description} index={worthIndexing(tool)} age={ageOf(rowOf(tool).b, updated)}>
   <ToolPage tool={tool} row={rowOf(tool)} similar={similar} updated={updated} labels={labels} />
 </Layout>
 <script>

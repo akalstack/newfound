@@ -1,13 +1,15 @@
 ---
-import { categories, labels, rowOf, tools, top, updated } from '../data.ts';
+import { ages, categories, labels, ofAge, top, updated } from '../data.ts';
 import Layout from '../layouts/layout.astro';
 import { Home } from '../views/home.tsx';
 
-const blood = tools.find((t) => t.repo === 'anomalyco/blood');
+// Fewer details and more tools as they get older.
+const SHOWN = { day: 6, week: 7, month: 6, year: 12 };
+const groups = ages.filter((a) => a.count).map(({ age, count }) => ({ age, count, rows: top(ofAge(age), SHOWN[age]) }));
 ---
 
-<Layout path="" title="Newfound: new and trending GitHub tools for AI agents" description="A skill and MCP server that gives Claude Code, Cursor, Codex and other AI agents a fresh list of new open source tools. See what is rising on GitHub now." index>
-  <Home rows={top(tools, 10)} blood={blood ? rowOf(blood) : null} categories={categories} labels={labels} total={tools.length} updated={updated} />
+<Layout path="" title="Newfound: new and trending GitHub tools for AI agents" description="A skill and MCP server that gives Claude Code, Cursor, Codex and other AI agents a fresh list of new open source tools. See what is rising on GitHub now." index age="day">
+  <Home groups={groups} categories={categories} labels={labels} updated={updated} />
 </Layout>
 <script>
   import '../client/tabs.ts';

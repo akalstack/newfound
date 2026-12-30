@@ -7,6 +7,7 @@ export default defineConfig({
   site: project.siteUrl,
   srcDir: './src/site',
   outDir: './site-dist',
+  publicDir: './src/site/public',
   // Keep the source's whitespace, so a line break next to an inline link stays a space.
   compressHTML: false,
   integrations: [react()],

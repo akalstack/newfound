@@ -1,34 +1,33 @@
-import { ArrowUpRightIcon, TriangleAlertIcon } from 'lucide-react';
+import { TriangleAlertIcon } from 'lucide-react';
 import type { ReactNode } from 'react';
-import { BirthChart } from '@/components/birth-line';
 import { CodeBlock } from '@/components/code-block';
+import { LifeLine } from '@/components/life-line';
 import { ToolIcon } from '@/components/tool-icon';
 import { ToolList } from '@/components/tool-list';
 import { buttonVariants } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
-import { age, n, nameOf, ownerOf, signed, type Row } from '@/row';
+import { ageOf, ageParts, n, nameOf, ownerOf, signed, type Row } from '@/row';
 import { categoryLabel, REPO_URL } from '../../core/config.ts';
 import { repoUrl, safeUrl } from '../../core/text.ts';
 import { WINDOW_DAYS, type Growth, type Tool, type WindowId } from '../../core/types.ts';
 import { describe } from '../../core/view.ts';
-import { Crumbs, PAGE_CLASS } from './list.tsx';
+import { Crumbs } from './list.tsx';
 
 const BASIS: Record<Growth['basis'], string> = {
   'since-creation': 'all its stars, since it is younger than this', snapshots: 'measured from our dated counts', 'star-history': "measured from GitHub's star history", average: 'an estimate: total stars divided by age',
 };
 const day = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-const LINK = 'text-blue-light underline underline-offset-4 hover:text-foreground';
 
 function When({ iso, time = false }: { iso: string; time?: boolean }) {
   return <time dateTime={iso}>{day.format(new Date(iso))}{time && `, ${iso.slice(11, 16)} UTC`}</time>;
 }
 
-function Section({ id, title, children, className }: { id: string; title: string; children: ReactNode; className?: string }) {
+/** One entry in the record: its name on the left, what we know on the right. */
+function Entry({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return (
-    <section aria-labelledby={id} className={cn('min-w-0', className)}>
-      <h2 id={id} className="mb-4 text-xl font-bold tracking-[-0.02em]">{title}</h2>
-      {children}
+    <section aria-labelledby={id} className="grid gap-x-10 gap-y-3 border-t-2 border-ink py-7 first:border-t-0 first:pt-0 md:grid-cols-[13rem_minmax(0,1fr)] sm:py-9">
+      <h2 id={id} className="heading text-xl">{title}</h2>
+      <div className="min-w-0 max-w-[48rem]">{children}</div>
     </section>
   );
 }
@@ -36,96 +35,95 @@ function Section({ id, title, children, className }: { id: string; title: string
 export function ToolPage({ tool, row, similar, updated, labels }: { tool: Tool; row: Row; similar: Row[]; updated: string; labels: Record<string, string> }) {
   const category = tool.categories[0]!;
   const score = tool.score.week;
-  const estimated = tool.growth.week.basis === 'average';
+  const week = tool.growth.week;
+  const [age, unit] = ageParts(row.b, updated);
   // Homepage and docs come from the project, so only http and https addresses become links.
   const links = ([['Homepage', tool.homepage], ['Docs', tool.start?.docs], ['llms.txt', tool.start?.llmsTxt], ['Its own agent skill', tool.start?.skill]] as const)
     .flatMap(([label, url]) => { const safe = safeUrl(url); return safe ? [[label, safe] as const] : []; });
-  const licence = tool.licence === 'custom' ? 'Not a standard one; read it first' : (tool.licence ?? 'None detected');
-  const release = tool.latestRelease ? tool.latestRelease.tag : tool.releases === 0 ? 'None' : 'Unknown';
-  const key: [string, ReactNode][] = [
-    ['Stars', n(tool.stars)], [estimated ? 'Last 7 days, estimated' : 'Last 7 days', signed(tool.growth.week.stars)], ['Age', age(row.b, updated).replace(/ old$/, '')],
-    ['Licence', licence], ['Latest release', release], ['Last push', <When iso={tool.pushedAt} />],
-  ];
-  const more: [string, ReactNode][] = [
-    ['Created', <When iso={tool.createdAt} />], ['First seen by Newfound', <When iso={tool.firstSeenAt} />], ['Last updated here', <When iso={tool.updatedAt} time />],
-    ['Main language, per GitHub', tool.language], ['Release date', tool.latestRelease ? <When iso={tool.latestRelease.at} /> : null], ['Forks', n(tool.forks)], ['Open issues', n(tool.openIssues)],
-    ['Commits, last 30 days', tool.commits30d === null ? null : n(tool.commits30d)], ['Commit authors, last 30 days', tool.authors30d === null ? null : n(tool.authors30d)],
-  ];
-  const parts: [string, number, number][] = [['Growth', score.growth, 60], ['Share of stars gained this week', score.share, 15], ['Project health', score.health, 25]];
   const found = [...new Set(tool.maturity.map((m) => m.quote))];
   const quotes = found.filter((q) => !found.some((other) => other !== q && other.includes(q)));
+  const facts: [string, ReactNode][] = [
+    ['Stars', n(tool.stars)], ['Forks', n(tool.forks)], ['Open issues', n(tool.openIssues)], ['Main language, per GitHub', tool.language],
+    ['Licence', tool.licence === 'custom' ? 'Not a standard one; read it first' : (tool.licence ?? 'None detected')],
+    ['Latest release', tool.latestRelease ? <>{tool.latestRelease.tag}, <When iso={tool.latestRelease.at} /></> : tool.releases === 0 ? 'None' : null],
+    ['Commits, last 30 days', tool.commits30d === null ? null : n(tool.commits30d)], ['Commit authors, last 30 days', tool.authors30d === null ? null : n(tool.authors30d)],
+    ['Last push', <When iso={tool.pushedAt} />], ['Created', <When iso={tool.createdAt} />], ['First seen by Newfound', <When iso={tool.firstSeenAt} />], ['Last updated here', <When iso={tool.updatedAt} time />],
+  ];
+  const parts: [string, number, number][] = [['Growth', score.growth, 60], ['Share of stars gained this week', score.share, 15], ['Project health', score.health, 25]];
+  const licence = tool.licence === 'custom' ? 'Its licence is not a standard one.' : tool.licence ? `${tool.licence} licence.` : 'No licence detected.';
 
   return (
-    <div className={PAGE_CLASS}>
-      <Crumbs links={[['/', 'Newfound'], ['/browse/', 'Browse'], [`/category/${category}/`, categoryLabel(category)]]} />
-      <header>
-        <div className="flex items-center gap-4 sm:gap-5">
-          <ToolIcon row={row} size="large" />
-          <div className="min-w-0">
-            <h1 className="text-3xl leading-[1.1] font-extrabold tracking-[-0.03em] wrap-anywhere sm:text-[2.75rem]">{nameOf(tool.repo)}</h1>
-            <p className="mt-1 text-muted-foreground wrap-anywhere">by {ownerOf(tool.repo)}</p>
+    <>
+      <div data-age={ageOf(row.b, updated)} className="pt-1 pb-8 sm:pb-10">
+        <div className="wrap-page">
+          <Crumbs links={[['/', 'Newfound'], ['/browse/', 'Browse'], [`/category/${category}/`, categoryLabel(category)]]} />
+          <div className="mt-3 grid gap-x-14 gap-y-7 md:grid-cols-[minmax(0,1fr)_auto]">
+            <div className="min-w-0 max-md:order-2">
+              <div className="flex items-center gap-4">
+                <ToolIcon row={row} size="large" />
+                <div className="min-w-0">
+                  <h1 className="heading text-[2rem] wrap-anywhere sm:text-5xl">{nameOf(tool.repo)}</h1>
+                  <p className="mt-1 wrap-anywhere">by {ownerOf(tool.repo)}</p>
+                </div>
+              </div>
+              <p className="mt-5 max-w-[58ch] text-lg leading-snug text-pretty wrap-anywhere sm:text-xl">{describe(tool) || 'This project has no description.'}</p>
+              <p className="mt-4 max-w-[62ch] leading-snug"><strong>{n(tool.stars)} stars</strong>, {signed(week.stars)} in the last 7 days{week.basis === 'average' && ' (estimated)'}. {licence}</p>
+              <ul aria-label="Links" className="mt-6 flex flex-wrap gap-2.5">
+                <li className="max-sm:w-full"><a href={repoUrl(tool.repo)} rel="noopener" className={cn(buttonVariants(), 'max-sm:w-full')}>View on GitHub</a></li>
+                {links.map(([label, url]) => <li key={label}><a href={url} rel="nofollow noopener" className={buttonVariants({ variant: 'outline' })}>{label}</a></li>)}
+              </ul>
+            </div>
+            <p className="flex items-end gap-3 max-md:order-1 md:flex-col md:items-end md:gap-0"><span className="numeral text-[7rem] sm:text-[11rem] lg:text-[14rem]">{age}</span><span className="heading text-2xl max-md:pb-0.5 sm:text-3xl">{unit} old</span></p>
           </div>
+          <figure className="mt-10">
+            <LifeLine row={row} updated={updated} height={30} className="max-sm:hidden" />
+            <LifeLine row={row} updated={updated} height={72} className="sm:hidden" />
+            <figcaption className="mt-2 flex justify-between gap-6 text-[0.9375rem]"><span>30 days ago</span><span className="text-center">Stars a day</span><span>Today</span></figcaption>
+          </figure>
         </div>
-        <p className="mt-6 max-w-[62ch] text-lg leading-relaxed text-pretty wrap-anywhere">{describe(tool) || 'This project has no description.'}</p>
-        <ul aria-label="Links" className="mt-6 flex flex-wrap gap-2.5">
-          <li className="max-sm:w-full"><a href={repoUrl(tool.repo)} rel="noopener" className={cn(buttonVariants(), 'h-11 gap-2 px-5 text-base max-sm:w-full')}>View on GitHub<ArrowUpRightIcon aria-hidden="true" /></a></li>
-          {links.map(([label, url]) => <li key={label}><a href={url} rel="nofollow noopener" className={cn(buttonVariants({ variant: 'outline' }), 'h-11 px-4 text-base')}>{label}</a></li>)}
-        </ul>
-      </header>
-
-      <Card className="mt-8 block py-0">
-        <dl className="grid grid-cols-2 gap-px bg-white/9 sm:grid-cols-3 lg:grid-cols-6">
-          {key.map(([label, value]) => (
-            <div key={label} className="min-w-0 bg-card px-4 py-3.5"><dt className="text-[0.8125rem] text-muted-foreground">{label}</dt><dd className="mt-0.5 text-base font-semibold wrap-anywhere">{value}</dd></div>
-          ))}
-        </dl>
-      </Card>
-
-      <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-14">
-        <div className="grid min-w-0 content-start gap-12">
-          {(quotes.length > 0 || tool.notes.length > 0) && (
-            <section aria-labelledby="limits" className="rounded-xl bg-spark/8 p-5 ring-1 ring-spark/30 sm:p-6">
-              <h2 id="limits" className="flex items-center gap-2 text-lg font-bold tracking-[-0.01em]"><TriangleAlertIcon aria-hidden="true" className="size-5 text-spark" />Before you use it</h2>
-              {quotes.length > 0 && <><p className="mt-3 text-muted-foreground">Its README says:</p><ul className="mt-1 grid list-disc gap-1 pl-5 wrap-anywhere">{quotes.map((q) => <li key={q}><q>{q}</q></li>)}</ul></>}
-              {tool.notes.length > 0 && <><p className="mt-3 text-muted-foreground">From the numbers:</p><ul className="mt-1 grid list-disc gap-1 pl-5">{tool.notes.map((c) => <li key={c}>{c[0]!.toUpperCase() + c.slice(1)}</li>)}</ul></>}
-            </section>
-          )}
-          {tool.start?.install && (
-            <Section id="start" title="Start">
-              <p className="mb-3 text-muted-foreground">Its README gives this command. Read it before you run it.</p>
-              <CodeBlock code={tool.start.install} />
-            </Section>
-          )}
-          <Section id="growth" title="Growth">
-            <BirthChart row={row} updated={updated} height={72} />
-            <ul className="mt-6 grid gap-x-8 gap-y-4 sm:grid-cols-3">
-              {(Object.keys(WINDOW_DAYS) as WindowId[]).map((w) => (
-                <li key={w}><strong className="text-xl font-bold">{signed(tool.growth[w].stars)}</strong> in {w === 'day' ? '1 day' : `${WINDOW_DAYS[w]} days`}<span className="mt-0.5 block text-sm text-muted-foreground">{BASIS[tool.growth[w].basis]}</span></li>
-              ))}
-            </ul>
-          </Section>
-          {tool.intro && <Section id="readme" title="From its README"><blockquote className="max-w-[70ch] leading-relaxed text-muted-foreground wrap-anywhere">{tool.intro}</blockquote></Section>}
-          {tool.claimsFast && <p className="-mt-6 text-sm text-muted-foreground">The project says it is fast. Newfound has not measured that.</p>}
-        </div>
-        <aside className="grid min-w-0 content-start gap-12">
-          <Section id="facts" title="More facts">
-            <dl className="border-t text-[0.9375rem]">
-              {more.map(([label, value]) => value && <div key={label} className="flex justify-between gap-4 border-b py-2.5"><dt className="text-muted-foreground">{label}</dt><dd className="min-w-0 text-right wrap-anywhere">{value}</dd></div>)}
-            </dl>
-          </Section>
-          <Section id="rank" title="Why it ranks here">
-            <p className="leading-relaxed text-muted-foreground">It scores {score.total} of 100 for the last 7 days. This sorts lists; it does not rate quality. <a href={`${REPO_URL}/blob/main/docs/ranking.md`} className={LINK}>The formula</a></p>
-            <ul className="mt-4 grid gap-3.5 text-sm">
-              {parts.map(([label, value, max]) => (
-                <li key={label}><div className="mb-1.5 flex justify-between gap-3"><span>{label}</span><span className="text-muted-foreground">{value} of {max}</span></div><svg aria-hidden="true" viewBox={`0 0 ${max} 1`} preserveAspectRatio="none" className="block h-1.5 w-full rounded-full bg-white/10"><rect className="fill-blue-light" width={value} height="1" /></svg></li>
-              ))}
-            </ul>
-            {score.adjustments.map((a) => <p key={a} className="mt-3 text-sm text-muted-foreground">Adjusted {a}</p>)}
-          </Section>
-        </aside>
       </div>
 
-      {similar.length > 0 && <Section id="similar" title={`Also rising in ${categoryLabel(category)}`} className="mt-16"><ToolList rows={similar} updated={updated} labels={labels} /></Section>}
-    </div>
+      <div className="wrap-page mt-10 sm:mt-14">
+        {(quotes.length > 0 || tool.notes.length > 0) && (
+          <Entry id="limits" title="Before you use it">
+            {quotes.length > 0 && <><p className="flex items-center gap-2 font-bold"><TriangleAlertIcon aria-hidden="true" className="size-5" />Its README says</p><ul className="mt-2 grid gap-2 text-lg leading-snug wrap-anywhere">{quotes.map((q) => <li key={q}><q>{q}</q></li>)}</ul></>}
+            {tool.notes.length > 0 && <><p className="mt-5 font-bold first:mt-0">From the numbers</p><ul className="mt-1 grid gap-1">{tool.notes.map((c) => <li key={c}>{c[0]!.toUpperCase() + c.slice(1)}</li>)}</ul></>}
+          </Entry>
+        )}
+        {tool.start?.install && (
+          <Entry id="start" title="How to get it">
+            <p className="mb-3">Its README gives this command. Read it before you run it.</p>
+            <CodeBlock code={tool.start.install} />
+          </Entry>
+        )}
+        <Entry id="growth" title="How it grew">
+          <dl className="grid gap-3">
+            {(Object.keys(WINDOW_DAYS) as WindowId[]).map((w) => (
+              <div key={w} className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-baseline gap-x-4 sm:grid-cols-[7rem_8rem_minmax(0,1fr)]"><dt>{w === 'day' ? '1 day' : `${WINDOW_DAYS[w]} days`}</dt><dd className="text-xl font-bold">{signed(tool.growth[w].stars)}</dd><dd className="text-soft max-sm:col-start-2">{BASIS[tool.growth[w].basis]}</dd></div>
+            ))}
+          </dl>
+          {tool.claimsFast && <p className="mt-5">The project says it is fast. Newfound has not measured that.</p>}
+        </Entry>
+        <Entry id="facts" title="Facts">
+          <dl className="grid gap-x-12 gap-y-2.5 sm:grid-cols-2">
+            {facts.map(([label, value]) => value && <div key={label} className="flex flex-wrap justify-between gap-x-4 leading-snug"><dt className="text-soft">{label}</dt><dd className="min-w-0 text-right font-medium wrap-anywhere">{value}</dd></div>)}
+          </dl>
+        </Entry>
+        {tool.intro && <Entry id="readme" title="From its README"><blockquote className="max-w-[68ch] leading-relaxed wrap-anywhere">{tool.intro}</blockquote></Entry>}
+        <Entry id="rank" title="Why it ranks here">
+          <p className="max-w-[62ch]">It scores {score.total} of 100 for the last 7 days. This sorts lists; it does not rate quality. <a href={`${REPO_URL}/blob/main/docs/ranking.md`} className="text-link">The formula</a></p>
+          <ul className="mt-4 grid gap-1.5">
+            {parts.map(([label, value, max]) => <li key={label} className="flex max-w-md justify-between gap-4"><span>{label}</span><span className="font-medium">{value} of {max}</span></li>)}
+          </ul>
+          {score.adjustments.map((a) => <p key={a} className="mt-3">Adjusted {a}</p>)}
+        </Entry>
+        {similar.length > 0 && (
+          <section aria-labelledby="similar" className="pt-10 pb-20 sm:pb-24">
+            <h2 id="similar" className="heading mb-6 text-[1.75rem] sm:text-4xl">Also rising in {categoryLabel(category)}</h2>
+            <ToolList rows={similar} updated={updated} labels={labels} />
+          </section>
+        )}
+      </div>
+    </>
   );
 }

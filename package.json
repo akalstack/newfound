@@ -53,7 +53,8 @@
   "devDependencies": {
     "@astrojs/react": "^7.1.11",
     "@base-ui/react": "^1.10.0",
-    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@fontsource-variable/anybody": "^6.0.1",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
     "@modelcontextprotocol/client": "^2.6.0",
     "@modelcontextprotocol/server": "^2.6.0",
     "@tailwindcss/vite": "^4.3.5",
