@@ -102,20 +102,20 @@ Agents that can fetch a URL can read the JSON files directly. [llms.txt](llms.tx
 ## Rising now
 
 <!-- rising:start -->
-As of 2026-12-29, from 2,180 tools. This block is refreshed once a day; the linked lists are refreshed on every run.
+As of 2026-12-30, from 2,253 tools. This block is refreshed once a day; the linked lists are refreshed on every run.
 
 | Tool | What it does | Stars | Gained in 7 days | Age | Known limits |
 | --- | --- | ---: | ---: | ---: | --- |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 10,886 | +10,886 | 4 days |  |
-| [context\-dot\-dev/blood\-browser](https://github.com/context-dot-dev/blood-browser) | A headless browser written from scratch in Blood&#58; HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file | 4,369 | +4,369 | 3 days | README: experimental |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | A code\-first film studio written in Blood | 6,069 | +6,069 | 3 days | README: breaking changes expected |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | 20,436 | +14,858 | 17 days | README: parts not for production, README: pre-alpha, README: breaking changes expected |
-| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NVIDIA Open Computer Agent \(NOCA\)&#58; a computer\-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. | 14,106 | +9,820 | 160 days | README: experimental |
-| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | Windows shell replacement in Rust&#58; taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | 19,397 | +11,046 | 41 days |  |
-| [yetone/alma](https://github.com/yetone/alma) | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android | 7,773 | +7,773 | 4 days |  |
-| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | HarmonyOS as an ordinary app on arm64 Android phones&#58; no VM, no root | 511 | +511 | 20 h | README: early development |
-| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine&#58; ARM64 natively, x64 and 32\-bit x86 with Windows\' own translator. A user\-mode NT… | 1,791 | +1,791 | 3 days |  |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the br… | 816 | +816 | 23 h | README: experimental |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 12,099 | +12,099 | 5 days |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | 23,584 | +18,063 | 18 days | README: parts not for production, README: pre-alpha, README: breaking changes expected |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the br… | 2,344 | +2,344 | 45 h | README: experimental |
+| [context\-dot\-dev/blood\-browser](https://github.com/context-dot-dev/blood-browser) | A headless browser written from scratch in Blood&#58; HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file | 4,978 | +4,978 | 4 days | README: experimental |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | A code\-first film studio written in Blood | 6,900 | +6,900 | 4 days | README: breaking changes expected |
+| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | HarmonyOS as an ordinary app on arm64 Android phones&#58; no VM, no root | 1,585 | +1,585 | 41 h | README: early development |
+| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | Windows shell replacement in Rust&#58; taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | 20,204 | +11,645 | 42 days |  |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine&#58; ARM64 natively, x64 and 32\-bit x86 with Windows\' own translator. A user\-mode NT… | 2,452 | +2,452 | 4 days |  |
+| [yetone/alma](https://github.com/yetone/alma) | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android | 8,055 | +8,055 | 5 days |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription \(e.g. Claude Code, Grok, Agy, Codex\). Available on desktop, mobile and remote… | 223,189 | +18,406 | 287 days |  |
 
 More: [trending this week](https://github.com/akalstack/newfound/blob/data/lists/trending-this-week.md), [created in the last 48 hours](https://github.com/akalstack/newfound/blob/data/lists/created-in-the-last-48-hours.md), [all categories](https://github.com/akalstack/newfound/blob/data/lists/README.md).
 
