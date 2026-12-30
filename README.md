@@ -43,15 +43,6 @@ mkdir -p ~/.agents/skills && cp -R newfound/skills/newfound ~/.agents/skills/   
 
 Needs Node 20 or later.
 
-> The npm package is not published yet, so the commands with `@akalstack/newfound` do not work today. Until then, clone this repository and use its server file:
->
-> ```sh
-> git clone --depth 1 https://github.com/akalstack/newfound
-> claude mcp add --scope user newfound -- node "$PWD/newfound/dist/newfound-mcp.mjs"
-> ```
->
-> For other clients, use `node` as the command and the full path to that file as its argument.
-
 **Claude Code**
 
 ```sh
@@ -76,7 +67,7 @@ codex mcp add newfound -- npx -y @akalstack/newfound
 
 **Without npm**, straight from this repository:
 
-- Clone it and use `node /path/to/newfound/dist/newfound-mcp.mjs` as the command. It is one file with nothing to install. This is the most reliable way.
+- Clone it and use `node /path/to/newfound/dist/newfound-mcp.mjs` as the command. It is one file with nothing to install.
 - Or let `npx` fetch it: `npx -y --allow-git=all github:akalstack/newfound`. npm 12 blocks packages from git unless you pass that flag.
 
 | Tool | Use |
