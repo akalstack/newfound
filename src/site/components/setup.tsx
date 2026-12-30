@@ -1,24 +1,28 @@
 import { CodeBlock } from '@/components/code-block';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
-// The npm package is not published yet. Once it is, the server command is `npx -y @akalstack/newfound` without the clone.
-const CLONE = 'git clone --depth 1 https://github.com/akalstack/newfound';
-const SERVER = '"$PWD/newfound/dist/newfound-mcp.mjs"';
-const CURSOR = JSON.stringify({ mcpServers: { newfound: { command: 'node', args: ['/full/path/to/newfound/dist/newfound-mcp.mjs'] } } }, null, 2);
+const SERVER = 'npx -y @akalstack/newfound';
+const MCP_JSON = `{
+  "mcpServers": {
+    "newfound": {
+      "command": "npx",
+      "args": ["-y", "@akalstack/newfound"]
+    }
+  }
+}`;
 
 const SETUPS: { id: string; label: string; steps: { title: string; code: string }[] }[] = [
   { id: 'claude', label: 'Claude Code', steps: [
     { title: 'Skill', code: 'npx skills add akalstack/newfound -a claude-code' },
-    { title: 'Or MCP server', code: `${CLONE}\nclaude mcp add --scope user newfound -- node ${SERVER}` } ] },
+    { title: 'Or MCP server', code: `claude mcp add --scope user newfound -- ${SERVER}` } ] },
   { id: 'cursor', label: 'Cursor', steps: [
     { title: 'Skill', code: 'npx skills add akalstack/newfound -a cursor' },
-    { title: 'Or MCP server: clone the repository', code: CLONE },
-    { title: 'Then add it to ~/.cursor/mcp.json', code: CURSOR } ] },
+    { title: 'Or MCP server, in ~/.cursor/mcp.json', code: MCP_JSON } ] },
   { id: 'codex', label: 'Codex', steps: [
     { title: 'Skill', code: 'npx skills add akalstack/newfound -a codex' },
-    { title: 'Or MCP server', code: `${CLONE}\ncodex mcp add newfound -- node ${SERVER}` } ] },
+    { title: 'Or MCP server', code: `codex mcp add newfound -- ${SERVER}` } ] },
   { id: 'other', label: 'Other', steps: [
-    { title: 'MCP server over stdio', code: `${CLONE}\nnode ${SERVER}` },
+    { title: 'MCP server, in your client’s config', code: MCP_JSON },
     { title: 'Or let the agent read the files', code: 'https://newfound.akalstack.com/llms.txt' } ] },
 ];
 
