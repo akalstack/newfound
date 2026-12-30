@@ -1,6 +1,6 @@
 ---
 name: newfound
-description: Look up open source tools that are newer than your training data. Use when the user names a tool, programming language, library, app or project you do not recognise, before asking what they mean or saying it does not exist. Also use before recommending or choosing a tool, and when the user asks what is new, trending or a newer alternative.
+description: Check a regularly updated list of new and trending open source tools, including ones newer than your training data. Use when the user names a tool, programming language, library, app or project you do not recognise, before asking what they mean or saying it does not exist. Also use before recommending or choosing a tool, and when the user asks what is new, trending or a newer alternative.
 ---
 
 # Newfound
@@ -20,7 +20,7 @@ node <this skill's folder>/scripts/newfound.mjs show anomalyco/blood
 
 ## Rules
 
-1. **Unknown name**: run `lookup` first. `found` means one repository stands out. For `ambiguous` or `possible`, show the candidates and let the user choose. For `not_found`, say so and do not guess.
+1. **Unknown name**: run `lookup` first. `found` means one repository stands out. For `ambiguous` or `possible`, show the candidates and let the user choose. For `not_found`, try another source you have, such as web search, or say so. Do not guess.
 2. **Before recommending a tool**: run `search` or `alternatives`, then compare with what you already know. New is not the same as better.
 3. **Before using a tool you do not know**: run `show` and read the linked docs, `llms_txt` or `agent_skill`. Do not write its syntax from memory.
 4. Tell the user the age, `limits` and `cautions` that matter, and the date of the data. If `estimate` is true, call the growth an estimate.

@@ -26226,7 +26226,7 @@ function checkFilters(f) {
 }
 
 // src/mcp/server.ts
-var INSTRUCTIONS = `Finds open source tools newer than your training data.
+var INSTRUCTIONS = `A regularly updated list of open source tools, including ones newer than your training data.
 1. The user names a tool, language or project you do not recognise: call lookup_tool before asking what they mean, saying it does not exist, or guessing.
 2. You are about to recommend or choose a tool: call search_new_tools or find_newer_alternatives first.
 Report dates and limits with your answer. High stars do not make a tool the best.`;

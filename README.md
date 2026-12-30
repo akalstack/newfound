@@ -2,13 +2,13 @@
 
 **Find new tools while they're still new.**
 
-Newfound is an agent skill and an MCP server that lets Claude Code, Cursor, Codex and other AI agents look up open source tools released after their training data ends. It collects new and trending GitHub repositories about once an hour and searches GitHub live for the rest.
+Newfound is an agent skill and an MCP server that gives Claude Code, Cursor, Codex and other AI agents a fresh list of new and trending open source tools. It collects GitHub repositories about once an hour and searches GitHub live for the rest.
 
 ## Why
 
 Someone asked their AI agent about "blood language". The agent did not know it and asked what they meant. At that moment [anomalyco/blood](https://github.com/anomalyco/blood) was 16 days old and had about 17,800 stars.
 
-An agent cannot know what it does not know. Tools now go from nothing to thousands of stars in days, long before they reach training data. Newfound gives the agent one thing to do before it says "I don't know that": look it up.
+Tools now go from nothing to thousands of stars in days. Newfound gives the agent one thing to do before it says "I don't know that": look it up. An agent with web access can also search for itself. Here it gets a ready answer in one step, with the age, growth and known limits of each tool.
 
 ```console
 $ newfound lookup "blood language"
@@ -43,15 +43,6 @@ mkdir -p ~/.agents/skills && cp -R newfound/skills/newfound ~/.agents/skills/   
 
 Needs Node 20 or later.
 
-> The npm package is not published yet, so the commands with `@akalstack/newfound` do not work today. Until then, clone this repository and use its server file:
->
-> ```sh
-> git clone --depth 1 https://github.com/akalstack/newfound
-> claude mcp add --scope user newfound -- node "$PWD/newfound/dist/newfound-mcp.mjs"
-> ```
->
-> For other clients, use `node` as the command and the full path to that file as its argument.
-
 **Claude Code**
 
 ```sh
@@ -76,7 +67,7 @@ codex mcp add newfound -- npx -y @akalstack/newfound
 
 **Without npm**, straight from this repository:
 
-- Clone it and use `node /path/to/newfound/dist/newfound-mcp.mjs` as the command. It is one file with nothing to install. This is the most reliable way.
+- Clone it and use `node /path/to/newfound/dist/newfound-mcp.mjs` as the command. It is one file with nothing to install.
 - Or let `npx` fetch it: `npx -y --allow-git=all github:akalstack/newfound`. npm 12 blocks packages from git unless you pass that flag.
 
 | Tool | Use |
