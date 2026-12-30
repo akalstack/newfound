@@ -1,7 +1,7 @@
 @import "tailwindcss" source("..");
 @import "tw-animate-css";
 
-/* Light and dark follow the system. Both are designed: light fades like a drying colour, dark like a cooling ember. */
+/* Light and dark follow the system. Both are neutral graphite with a single violet/lavender accent for small age marks. */
 @custom-variant dark (@media (prefers-color-scheme: dark));
 
 /* The state variants shadcn components use, copied from shadcn/tailwind.css so the site does not need the whole CLI. */
@@ -89,32 +89,34 @@
 }
 
 /*
- * One colour, and it only ever means age. New leaves on many trees open pink and lose it as they grow; a tool here
- * does the same: full colour on its first day, then paler, then the colour of the page.
+ * Neutral graphite with one restrained accent that only ever means age: a coloured strip beside each row,
+ * a thin top rule above Today, and Today's age numbers. Everything else stays neutral.
  */
 :root {
   color-scheme: light dark;
-  --background: #ece7ea;
-  --foreground: #2a1119;
-  --soft: #674a55;
-  --line: rgb(42 17 25 / 22%);
-  --field: #fffbfc;
-  --day: #ff5d78;
-  --week: #ff9aa6;
-  --month: #f4c3c9;
-  --year: #d9ced4;
+  --background: #f5f5f6;
+  --foreground: #1d1e21;
+  --soft: #5b5d63;
+  --line: rgb(29 30 33 / 20%);
+  --field: #ffffff;
+  --day: #5b3fa3;
+  --week: #a797cf;
+  --month: #c9c6d3;
+  --year: #dcdce0;
+  --accent-text: #5b3fa3;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #21171c;
-    --foreground: #fdeff1;
-    --soft: #cbafb7;
-    --line: rgb(253 239 241 / 24%);
-    --field: #150d11;
-    --day: #b3203f;
-    --week: #7f2439;
-    --month: #542634;
-    --year: #392a31;
+    --background: #222326;
+    --foreground: #f0f0f2;
+    --soft: #b2b4ba;
+    --line: rgb(240 240 242 / 22%);
+    --field: #17181a;
+    --day: #b9a6ee;
+    --week: #7a6ba6;
+    --month: #54515f;
+    --year: #3e3f44;
+    --accent-text: #c3b3f2;
   }
 }
 
@@ -141,22 +143,48 @@
 }
 
 @layer components {
-  /* The surface of one age. Quiet text turns to full ink on the strong colours to stay readable. */
-  [data-age="day"] {
-    background-color: var(--day);
-    --soft: var(--foreground);
+  /* Colour stays on small marks: the newest ages are written in it, and a strip beside each row fades with age. */
+  section[data-age="day"] .numeral,
+  main > div[data-age="day"] .numeral,
+  li > div[data-age="day"] .numeral {
+    color: var(--accent-text);
   }
-  [data-age="week"] {
-    background-color: var(--week);
-    --soft: var(--foreground);
+  li > div[data-age],
+  li[data-age],
+  button[data-age] {
+    background-color: var(--field);
   }
-  [data-age="month"] {
-    background-color: var(--month);
-    --soft: var(--foreground);
+  li > div[data-age="day"],
+  li[data-age="day"],
+  button[data-age="day"] {
+    box-shadow: inset 6px 0 var(--day);
   }
-  [data-age="year"] {
-    background-color: var(--year);
-    --soft: var(--foreground);
+  li > div[data-age="week"],
+  li[data-age="week"],
+  button[data-age="week"] {
+    box-shadow: inset 6px 0 var(--week);
+  }
+  li > div[data-age="month"],
+  li[data-age="month"],
+  button[data-age="month"] {
+    box-shadow: inset 6px 0 var(--month);
+  }
+  li > div[data-age="year"],
+  li[data-age="year"],
+  button[data-age="year"] {
+    box-shadow: inset 6px 0 var(--year);
+  }
+  li > div[data-age] {
+    padding-left: 1rem;
+  }
+  section[data-age] > div::before {
+    content: "";
+    display: block;
+    border-top: 2px solid var(--foreground);
+    margin-bottom: 1.75rem;
+  }
+  section[data-age="day"] > div::before {
+    border-color: var(--day);
   }
 }
 

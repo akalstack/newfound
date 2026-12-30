@@ -12,7 +12,7 @@ export function ToolIcon({ row, size = 'small', className }: { row: Pick<Row, 'r
     return <span aria-hidden="true" className={cn(shape, 'numeral grid place-items-center', letter)}>{first}</span>;
   }
   const [file, dark, tone, avatar] = row.i;
-  const plate = tone === 'dark' ? 'bg-white p-1' : tone === 'light' ? 'bg-[#2a1119] p-1' : '';
+  const plate = tone === 'dark' ? 'bg-white p-1' : tone === 'light' ? 'bg-[#1d1e21] p-1 dark:bg-[#222326]' : '';
   return (
     <picture className={cn(shape, plate)}>
       {dark && <source media="(prefers-color-scheme: dark)" srcSet={`/${dark}`} />}

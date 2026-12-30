@@ -35,7 +35,7 @@ npm run check         # types, tests and bundles
 
 `npm run collect` collects from GitHub into `./data`. It uses `GITHUB_TOKEN` or your `gh` login, and takes several minutes and a few thousand API requests the first time.
 
-`npm run site` builds the website from `./data`, and `npm run site:preview` serves it at http://localhost:4173 with the same security headers as the real one. They allow no inline scripts or styles, so avoid `style` attributes and Astro `client:` directives. In the design, colour only means age: the four steps in `src/site/styles/global.css` go from full colour (today) to the colour of the page (older than a month), in light and dark, and nothing else is coloured. `npx shadcn add <name>` adds a component. Site packages stay in `devDependencies`.
+`npm run site` builds the website from `./data`, and `npm run site:preview` serves it at http://localhost:4173 with the same security headers as the real one. They allow no inline scripts or styles, so avoid `style` attributes and Astro `client:` directives. In the design, colour only means age: light and dark stay neutral graphite, with a single violet/lavender accent on small age marks (Today's numbers, the rule above Today, and the side strip on each row). `npx shadcn add <name>` adds a component. Site packages stay in `devDependencies`.
 
 Run `npm run bundle` after changing code or config, and commit `dist/` and `skills/`. They are committed so that people can install from the repository without a build, and CI checks that they match.
 

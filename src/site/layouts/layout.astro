@@ -13,8 +13,9 @@ interface Props { path: string; title: string; description: string; index: boole
 const { path, title, description, index, age } = Astro.props;
 const canonical = `${SITE}/${path}`;
 const day = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(updated));
-// The browser's own bar takes the colour at the top of the page. Same values as styles/global.css.
-const [light, dark] = { day: ['#ff5d78', '#b3203f'], week: ['#ff9aa6', '#7f2439'], month: ['#f4c3c9', '#542634'], year: ['#d9ced4', '#392a31'], none: ['#ece7ea', '#21171c'] }[age ?? 'none'];
+// The browser's own bar uses the neutral page colour. Same values as styles/global.css.
+const light = '#f5f5f6';
+const dark = '#222326';
 const image = `${SITE}/og.png`;
 const nav = 'inline-flex min-h-11 items-center px-2.5 font-medium decoration-2 underline-offset-6 hover:underline aria-[current=page]:underline sm:px-4 max-sm:nth-2:-mr-2.5 sm:last:-mr-4';
 const foot = 'inline-flex min-h-11 items-center decoration-1 underline underline-offset-4 hover:decoration-3 sm:min-h-8';
