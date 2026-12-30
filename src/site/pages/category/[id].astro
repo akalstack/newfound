@@ -1,0 +1,12 @@
+---
+import { categories, categoryIndexed, inCategory, labels, top, updated, type CategoryCount } from '../../data.ts';
+import Layout from '../../layouts/layout.astro';
+import { CategoryPage } from '../../views/list.tsx';
+
+export const getStaticPaths = () => categories.map((c) => ({ params: { id: c.id }, props: c }));
+const { id, label, count } = Astro.props as CategoryCount;
+---
+
+<Layout path={`category/${id}/`} title={`New GitHub tools: ${label} | Newfound`} description={`New and trending open source tools for ${label.toLowerCase()}, with stars, growth, age and known limits.`} index={categoryIndexed({ id, count })}>
+  <CategoryPage id={id} rows={top(inCategory(id), 60)} total={count} categories={categories} labels={labels} updated={updated} />
+</Layout>

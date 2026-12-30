@@ -1,0 +1,17 @@
+---
+import { ECOSYSTEMS } from '../../../core/config.ts';
+import { categories, labels, tools, top, updated } from '../../data.ts';
+import Layout from '../../layouts/layout.astro';
+import { n, PAGE } from '../../row.ts';
+import { BrowsePage } from '../../views/list.tsx';
+
+const NAMES: Record<string, string> = { php: 'PHP', cpp: 'C++', csharp: 'C#', typescript: 'TypeScript', javascript: 'JavaScript', 'react-native': 'React Native' };
+const ecosystems = ECOSYSTEMS.map(([id]) => [id, NAMES[id] ?? id[0]!.toUpperCase() + id.slice(1)] as [string, string]);
+---
+
+<Layout path="browse/" title="Browse new GitHub tools | Newfound" description={`Search ${n(tools.length)} open source tools created in the last year by need, category, language and growth.`} index>
+  <BrowsePage rows={top(tools, PAGE)} ecosystems={ecosystems} total={tools.length} categories={categories} labels={labels} updated={updated} />
+</Layout>
+<script>
+  import '../../client/browse.ts';
+</script>

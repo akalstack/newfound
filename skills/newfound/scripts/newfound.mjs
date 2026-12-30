@@ -2814,7 +2814,7 @@ function checkFilters(f) {
 }
 
 // src/cli/main.ts
-var HELP = `Newfound: find open source tools that are newer than an AI model's training data.
+var HELP = `Newfound: a fresh list of new and trending open source tools, searchable by name or by need.
 
   lookup <name> [--hint <what it is>]     Identify a name you do not recognise
   search <need in plain words>            Find new tools by need

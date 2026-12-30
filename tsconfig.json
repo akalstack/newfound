@@ -1,8 +1,9 @@
 {
   "compilerOptions": {
     "target": "ES2023", "lib": ["ES2024", "DOM", "DOM.Iterable"], "module": "ESNext", "moduleResolution": "Bundler",
-    "types": ["node"], "strict": true, "noUncheckedIndexedAccess": true, "resolveJsonModule": true,
-    "skipLibCheck": true, "noEmit": true, "allowImportingTsExtensions": true, "verbatimModuleSyntax": true
+    "types": ["node", "astro/client"], "strict": true, "noUncheckedIndexedAccess": true, "resolveJsonModule": true,
+    "skipLibCheck": true, "noEmit": true, "allowImportingTsExtensions": true, "verbatimModuleSyntax": true,
+    "jsx": "react-jsx", "paths": { "@/*": ["./src/site/*"] }
   },
-  "include": ["src", "scripts", "test"]
+  "include": ["src", "scripts", "test", "astro.config.ts", "vitest.config.ts"]
 }

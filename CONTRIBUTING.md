@@ -24,7 +24,7 @@ If you maintain a tool, please say so in the pull request. Paid placement is not
 
 ## Working on the code
 
-You need Node 22 or later.
+You need Node 22.23 or later.
 
 ```sh
 npm ci
@@ -35,7 +35,7 @@ npm run check         # types, tests and bundles
 
 `npm run collect` collects from GitHub into `./data`. It uses `GITHUB_TOKEN` or your `gh` login, and takes several minutes and a few thousand API requests the first time.
 
-`npm run site` builds the website from `./data`, and `npm run site:preview` serves it at http://localhost:4173 with the same security headers as the real one.
+`npm run site` builds the website from `./data`, and `npm run site:preview` serves it at http://localhost:4173 with the same security headers as the real one. They allow no inline scripts or styles, so avoid `style` attributes and Astro `client:` directives. The theme is the one of [akalstack.com](https://akalstack.com): keep the tokens in `src/site/styles/global.css` the same as there. `npx shadcn add <name>` adds a component. Site packages stay in `devDependencies`.
 
 Run `npm run bundle` after changing code or config, and commit `dist/` and `skills/`. They are committed so that people can install from the repository without a build, and CI checks that they match.
 
@@ -44,6 +44,6 @@ Run `npm run bundle` after changing code or config, and commit `dist/` and `skil
 | `src/core` | Text rules, ranking, search and lookup, shared by everything |
 | `src/collector` | GitHub to `data/` |
 | `src/cli`, `src/mcp` | The skill's script and the MCP server |
-| `src/site` | `data/` to a static website in `site-dist/`. Browser code is in `src/site/client` |
+| `src/site` | `data/` to a static website in `site-dist/`, with Astro, React, Tailwind and [shadcn](https://ui.shadcn.com) components. Browser code is in `src/site/client` |
 
-Repository text is untrusted. Escape it with `escapeMarkdown` in Markdown and the `html` template in pages, and keep it under `project_text` in answers.
+Repository text is untrusted. Escape it with `escapeMarkdown` in Markdown and let JSX or Astro escape it in pages (never `set:html` or `dangerouslySetInnerHTML`), and keep it under `project_text` in answers.

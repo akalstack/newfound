@@ -1,0 +1,15 @@
+---
+import { categories, labels, rowOf, tools, top, updated } from '../data.ts';
+import Layout from '../layouts/layout.astro';
+import { Home } from '../views/home.tsx';
+
+const blood = tools.find((t) => t.repo === 'anomalyco/blood');
+---
+
+<Layout path="" title="Newfound: new and trending GitHub tools for AI agents" description="A skill and MCP server that gives Claude Code, Cursor, Codex and other AI agents a fresh list of new open source tools. See what is rising on GitHub now." index>
+  <Home rows={top(tools, 10)} blood={blood ? rowOf(blood) : null} categories={categories} labels={labels} total={tools.length} updated={updated} />
+</Layout>
+<script>
+  import '../client/tabs.ts';
+  import '../client/copy.ts';
+</script>

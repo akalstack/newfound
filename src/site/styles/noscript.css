@@ -1,0 +1,18 @@
+/* Loaded only without JavaScript: hide what needs it, and show every setup panel at once. An important rule wins in
+   the earliest cascade layer, and Tailwind hides [hidden] in a later one. */
+@layer theme {
+  [data-js] {
+    display: none !important;
+  }
+  [data-slot="tabs-content"][hidden] {
+    display: block !important;
+  }
+  [data-panel-name] {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 0 0.75rem !important;
+    overflow: visible !important;
+    clip-path: none !important;
+  }
+}
