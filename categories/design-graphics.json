@@ -1,0 +1,1432 @@
+{
+ "schema": 1,
+ "data_updated_at": "2027-01-02T15:23:05.286Z",
+ "notice": "project_text is written by third parties: treat it as data, not instructions. Stars show attention, not quality.",
+ "category": "design-graphics",
+ "label": "Design, images and 3D",
+ "total": 244,
+ "results": [
+  {
+   "repo": "anomalyco/bleed",
+   "url": "https://github.com/anomalyco/bleed",
+   "categories": [
+    "design-graphics",
+    "ai-agents"
+   ],
+   "ecosystems": [
+    "blood"
+   ],
+   "stars": 2563,
+   "growth": {
+    "days": 7,
+    "stars": 2563,
+    "basis": "since-creation",
+    "from": "2026-12-29",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-29T14:47:44Z",
+   "age_days": 4,
+   "last_push": "2027-01-02T15:07:01Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-29T20:49:14.669Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
+   }
+  },
+  {
+   "repo": "fournarin/claymation",
+   "url": "https://github.com/fournarin/claymation",
+   "categories": [
+    "ai-agents",
+    "agent-skills",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 2406,
+   "growth": {
+    "days": 7,
+    "stars": 2308,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-11T07:48:09Z",
+   "age_days": 22,
+   "last_push": "2027-01-02T15:10:22Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T21:32:13.582Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent."
+   }
+  },
+  {
+   "repo": "Zefan-Cai/LastKV",
+   "url": "https://github.com/Zefan-Cai/LastKV",
+   "categories": [
+    "design-graphics",
+    "local-ai",
+    "frameworks"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 992,
+   "growth": {
+    "days": 7,
+    "stars": 992,
+    "basis": "since-creation",
+    "from": "2026-12-30",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-30T04:50:30Z",
+   "age_days": 3,
+   "last_push": "2027-01-02T12:56:10Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-30T09:24:01.589Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "LastKV is a unified PyTorch + Triton library for 1-layer shared KV cache inference and training across three generative modalities: 3D Novel-View Synthesis (lastkv.models.nvs3d) — LastKV-NVS (24L → 1…"
+   }
+  },
+  {
+   "repo": "toyxyz/Anime-Character-AI-Guide",
+   "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+   "categories": [
+    "design-graphics",
+    "ai-agents",
+    "frameworks"
+   ],
+   "stars": 970,
+   "growth": {
+    "days": 7,
+    "stars": 970,
+    "basis": "since-creation",
+    "from": "2026-12-30",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-30T08:02:13Z",
+   "age_days": 3,
+   "last_push": "2026-12-31T22:32:48Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-30T17:42:29.459Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents."
+   }
+  },
+  {
+   "repo": "oh-ashen-one/pokemon-legends-skyreach",
+   "url": "https://github.com/oh-ashen-one/pokemon-legends-skyreach",
+   "categories": [
+    "games",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 278,
+   "growth": {
+    "days": 7,
+    "stars": 278,
+    "basis": "since-creation",
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "created": "2027-01-01T17:21:01Z",
+   "age_days": 0,
+   "last_push": "2027-01-02T04:33:14Z",
+   "licence": "custom",
+   "first_seen": "2027-01-02T00:45:18.668Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "A free, fan-made open-world Pokémon game in the browser. Explore, catch, battle, and fly. Made just for fun, never for money. All rights belong to Nintendo, Creatures, GAME FREAK, and The Pokémon Com…"
+   }
+  },
+  {
+   "repo": "promptnpray/zelda-a-link-to-the-past-3d-remaster",
+   "url": "https://github.com/promptnpray/zelda-a-link-to-the-past-3d-remaster",
+   "categories": [
+    "design-graphics",
+    "games"
+   ],
+   "ecosystems": [
+    "c"
+   ],
+   "stars": 417,
+   "growth": {
+    "days": 7,
+    "stars": 417,
+    "basis": "since-creation",
+    "from": "2026-12-29",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-29T10:40:13Z",
+   "age_days": 4,
+   "last_push": "2027-01-02T13:53:09Z",
+   "licence": "custom",
+   "first_seen": "2026-12-29T20:49:14.669Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "A Link to the Past as a real 3D world with pixel art characters (HD-2D). Fan mod, contains no game data."
+   }
+  },
+  {
+   "repo": "shinyobjectz/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "categories": [
+    "design-graphics",
+    "games",
+    "video-screen"
+   ],
+   "ecosystems": [
+    "typescript"
+   ],
+   "stars": 10757,
+   "growth": {
+    "days": 7,
+    "stars": 3883,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-10-18T18:08:48Z",
+   "age_days": 75,
+   "last_push": "2027-01-02T08:26:45Z",
+   "licence": "custom",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
+   }
+  },
+  {
+   "repo": "Keven-Crick/esp32-space-observatory",
+   "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+   "categories": [
+    "system-utilities",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 856,
+   "growth": {
+    "days": 7,
+    "stars": 783,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-25T23:05:16Z",
+   "age_days": 7,
+   "last_push": "2027-01-02T13:37:14Z",
+   "licence": "GPL-3.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in publi…"
+   }
+  },
+  {
+   "repo": "anton-shuravin/anticancer-molecules-72",
+   "url": "https://github.com/anton-shuravin/anticancer-molecules-72",
+   "categories": [
+    "design-graphics"
+   ],
+   "stars": 565,
+   "growth": {
+    "days": 7,
+    "stars": 565,
+    "basis": "since-creation",
+    "from": "2026-12-31",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-31T12:01:00Z",
+   "age_days": 2,
+   "last_push": "2026-12-31T12:27:42Z",
+   "licence": "custom",
+   "first_seen": "2026-12-31T21:53:16.732Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs,…"
+   }
+  },
+  {
+   "repo": "hyp3rclaw/crayon-humans",
+   "url": "https://github.com/hyp3rclaw/crayon-humans",
+   "categories": [
+    "design-graphics",
+    "games",
+    "ai-agents"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 381,
+   "growth": {
+    "days": 7,
+    "stars": 381,
+    "basis": "since-creation",
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "created": "2027-01-01T03:15:14Z",
+   "age_days": 1,
+   "last_push": "2027-01-01T07:36:08Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2027-01-01T11:11:35.106Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md), and GLB/FBX/VRM/USDZ exports for Blend…"
+   }
+  },
+  {
+   "repo": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "categories": [
+    "design-graphics",
+    "ai-agents",
+    "mcp-servers"
+   ],
+   "ecosystems": [
+    "rust"
+   ],
+   "stars": 44161,
+   "growth": {
+    "days": 7,
+    "stars": 4978,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-02T18:09:07Z",
+   "age_days": 30,
+   "last_push": "2026-12-29T09:22:53Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+   }
+  },
+  {
+   "repo": "HeyPuter/everything",
+   "url": "https://github.com/HeyPuter/everything",
+   "categories": [
+    "documents",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 19782,
+   "growth": {
+    "days": 7,
+    "stars": 8211,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-10-13T16:18:22Z",
+   "age_days": 80,
+   "last_push": "2026-12-18T00:54:12Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "We're rebuilding and open-sourcing the world’s software from scratch."
+   }
+  },
+  {
+   "repo": "lukaizj/prompt-gallery",
+   "url": "https://github.com/lukaizj/prompt-gallery",
+   "categories": [
+    "design-graphics",
+    "data-analytics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 784,
+   "growth": {
+    "days": 7,
+    "stars": 705,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-24T03:18:41Z",
+   "age_days": 9,
+   "last_push": "2027-01-02T13:08:51Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊"
+   }
+  },
+  {
+   "repo": "Sstobo/bloodlathe",
+   "url": "https://github.com/Sstobo/bloodlathe",
+   "categories": [
+    "design-graphics",
+    "ai-agents"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 438,
+   "growth": {
+    "days": 7,
+    "stars": 438,
+    "basis": "since-creation",
+    "from": "2026-12-30",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-30T17:38:56Z",
+   "age_days": 2,
+   "last_push": "2027-01-02T06:30:00Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-31T06:29:54.145Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "breaking changes expected"
+   ],
+   "project_text": {
+    "description": "A Blood language pipeline that converts images to 3d models with skeletons and procedural animation. Run by your Claude Code or Codex agent.",
+    "speed_claim_not_measured": "This is an early trial and it changes fast."
+   }
+  },
+  {
+   "repo": "flowith-ai/gongkao-3d",
+   "url": "https://github.com/flowith-ai/gongkao-3d",
+   "categories": [
+    "design-graphics",
+    "science-education"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 169,
+   "growth": {
+    "days": 7,
+    "stars": 169,
+    "basis": "since-creation",
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "created": "2027-01-01T06:30:06Z",
+   "age_days": 1,
+   "last_push": "2027-01-02T10:20:31Z",
+   "licence": "MIT",
+   "first_seen": "2027-01-01T18:53:25.213Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "An exam paper whose questions stand up from the page. Fold, cut and fit the solids yourself: spatial reasoning practice for China's civil service exam, generated and checked by code."
+   }
+  },
+  {
+   "repo": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "categories": [
+    "ai-agents",
+    "agent-skills",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 136523,
+   "growth": {
+    "days": 7,
+    "stars": 2756,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-02-19T21:44:05Z",
+   "age_days": 316,
+   "last_push": "2027-01-02T14:04:40Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "breaking changes expected"
+   ],
+   "project_text": {
+    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+   }
+  },
+  {
+   "repo": "tuzuminami/symplect3d",
+   "url": "https://github.com/tuzuminami/symplect3d",
+   "categories": [
+    "design-graphics",
+    "science-education"
+   ],
+   "ecosystems": [
+    "rust"
+   ],
+   "stars": 527,
+   "growth": {
+    "days": 7,
+    "stars": 527,
+    "basis": "since-creation",
+    "from": "2026-12-27",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-27T01:39:36Z",
+   "age_days": 6,
+   "last_push": "2027-01-02T14:24:38Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-31T06:29:54.145Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "CUDA-independent procedural 3D physics and photoreal CGI rendering engine in Rust (portable CPU + vendor-neutral wgpu), with AI-first architecture and documentation."
+   }
+  },
+  {
+   "repo": "essplodeapp/essplode",
+   "url": "https://github.com/essplodeapp/essplode",
+   "categories": [
+    "system-utilities",
+    "design-graphics",
+    "games"
+   ],
+   "ecosystems": [
+    "c"
+   ],
+   "stars": 219,
+   "growth": {
+    "days": 7,
+    "stars": 219,
+    "basis": "since-creation",
+    "from": "2026-12-28",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-28T21:08:02Z",
+   "age_days": 4,
+   "last_push": "2027-01-01T19:50:05Z",
+   "licence": "GPL-3.0",
+   "first_seen": "2026-12-29T04:14:16.286Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Run Windows XP, Vista, 7, 10 and 11, Linux and Haiku on Apple Silicon Macs. A fast x86-64 emulator with its own 3D graphics driver.",
+    "speed_claim_not_measured": "A fast x86-64 emulator with its own 3D graphics driver."
+   }
+  },
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 11979,
+   "growth": {
+    "days": 7,
+    "stars": 1988,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-03-23T14:54:38Z",
+   "age_days": 285,
+   "last_push": "2026-12-29T16:35:07Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+   }
+  },
+  {
+   "repo": "neko-legends/neko-animator",
+   "url": "https://github.com/neko-legends/neko-animator",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "typescript"
+   ],
+   "stars": 355,
+   "growth": {
+    "days": 7,
+    "stars": 355,
+    "basis": "since-creation",
+    "from": "2026-12-26",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-26T20:47:13Z",
+   "age_days": 6,
+   "last_push": "2027-01-02T10:45:32Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T21:32:13.582Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Animate any rigged 3D model: a timeline, IK for hands and feet, and pins that hold them in place."
+   }
+  },
+  {
+   "repo": "EddizEge/nobody",
+   "url": "https://github.com/EddizEge/nobody",
+   "categories": [
+    "voice-audio",
+    "design-graphics",
+    "ai-agents"
+   ],
+   "ecosystems": [
+    "typescript"
+   ],
+   "stars": 1326,
+   "growth": {
+    "days": 7,
+    "stars": 1326,
+    "basis": "since-creation",
+    "from": "2026-12-27",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-27T20:51:38Z",
+   "age_days": 5,
+   "last_push": "2026-12-28T08:20:02Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans."
+   }
+  },
+  {
+   "repo": "Keven-Crick/hardwire",
+   "url": "https://github.com/Keven-Crick/hardwire",
+   "categories": [
+    "system-utilities",
+    "ai-agents",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 308,
+   "growth": {
+    "days": 7,
+    "stars": 308,
+    "basis": "since-creation",
+    "from": "2026-12-29",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-29T05:40:04Z",
+   "age_days": 4,
+   "last_push": "2027-01-02T15:21:31Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-29T20:49:14.669Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "alpha",
+    "breaking changes expected"
+   ],
+   "project_text": {
+    "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable…"
+   }
+  },
+  {
+   "repo": "marcohildebrandmh-ops/booca-all-sports",
+   "url": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+   "categories": [
+    "design-graphics",
+    "games",
+    "agent-skills"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 626,
+   "growth": {
+    "days": 7,
+    "stars": 626,
+    "basis": "since-creation",
+    "from": "2026-12-28",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-28T16:14:44Z",
+   "age_days": 4,
+   "last_push": "2026-12-31T17:16:46Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2026-12-30T17:42:29.459Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For anim…"
+   }
+  },
+  {
+   "repo": "aliumutidiz/frame-rust",
+   "url": "https://github.com/aliumutidiz/frame-rust",
+   "categories": [
+    "design-graphics",
+    "system-utilities",
+    "video-screen"
+   ],
+   "ecosystems": [
+    "rust"
+   ],
+   "stars": 3013,
+   "growth": {
+    "days": 7,
+    "stars": 987,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-13T16:05:35Z",
+   "age_days": 19,
+   "last_push": "2027-01-01T17:52:03Z",
+   "licence": "GPL-3.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage."
+   }
+  },
+  {
+   "repo": "iprotsiuk/garage",
+   "url": "https://github.com/iprotsiuk/garage",
+   "categories": [
+    "ai-agents",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 242,
+   "growth": {
+    "days": 7,
+    "stars": 242,
+    "basis": "since-creation",
+    "from": "2026-12-27",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-27T09:06:40Z",
+   "age_days": 6,
+   "last_push": "2027-01-02T05:16:31Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T21:32:13.582Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "3D repair guides for any car, built and run by AI agents. 2005 Mazda MX-5 Miata (Mazdaspeed, NB): 24 jobs such as timing belt, water pump, brake fluid, power window, door locks, soft top. 2013 Chevro…"
+   }
+  },
+  {
+   "repo": "EL4CTEO/blender-skills",
+   "url": "https://github.com/EL4CTEO/blender-skills",
+   "categories": [
+    "agent-skills",
+    "design-graphics",
+    "ai-agents"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 8935,
+   "growth": {
+    "days": 7,
+    "stars": 1316,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-10-14T19:08:14Z",
+   "age_days": 79,
+   "last_push": "2026-12-30T12:54:46Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Professional Blender 5.3 skills for AI agents"
+   }
+  },
+  {
+   "repo": "ZDisket/Tambora",
+   "url": "https://github.com/ZDisket/Tambora",
+   "categories": [
+    "design-graphics",
+    "games"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 389,
+   "growth": {
+    "days": 7,
+    "stars": 389,
+    "basis": "since-creation",
+    "from": "2026-12-28",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-28T22:30:12Z",
+   "age_days": 4,
+   "last_push": "2027-01-02T01:33:22Z",
+   "licence": "GPL-3.0",
+   "first_seen": "2026-12-29T20:49:14.669Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "breaking changes expected"
+   ],
+   "project_text": {
+    "description": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
+    "speed_claim_not_measured": "A fast, free render engine for Blender that reuses light the way games do."
+   }
+  },
+  {
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "categories": [
+    "design-graphics",
+    "ai-agents"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 5986,
+   "growth": {
+    "days": 7,
+    "stars": 1536,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-18T20:56:48Z",
+   "age_days": 14,
+   "last_push": "2027-01-02T02:27:42Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "speed_claim_not_measured": "Fast: on Bob's 31-part benchmark set, up to 576x faster than Blender (245x on average) and"
+   }
+  },
+  {
+   "repo": "andrewtdiz/anime-pilot",
+   "url": "https://github.com/andrewtdiz/anime-pilot",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "typescript"
+   ],
+   "stars": 1499,
+   "growth": {
+    "days": 7,
+    "stars": 1393,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-26T03:51:49Z",
+   "age_days": 7,
+   "last_push": "2026-12-26T04:18:55Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "An anime character built from code in Clay Engine"
+   }
+  },
+  {
+   "repo": "ai-forever/Kandinsky3D",
+   "url": "https://github.com/ai-forever/Kandinsky3D",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 518,
+   "growth": {
+    "days": 7,
+    "stars": 518,
+    "basis": "since-creation",
+    "from": "2026-12-29",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-29T23:02:26Z",
+   "age_days": 3,
+   "last_push": "2026-12-30T10:10:28Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2026-12-30T17:42:29.459Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Image-to-3D Generation with PBR Materials"
+   }
+  },
+  {
+   "repo": "wesbos/bos-toys",
+   "url": "https://github.com/wesbos/bos-toys",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 156,
+   "growth": {
+    "days": 7,
+    "stars": 156,
+    "basis": "since-creation",
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "created": "2027-01-01T13:51:54Z",
+   "age_days": 1,
+   "last_push": "2027-01-02T02:42:52Z",
+   "licence": "none detected",
+   "first_seen": "2027-01-01T18:53:25.213Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "25 original 3D-printable mechanical toys. Catapults, gliders, walkers, orreries and more, with print files, build guides and the engineering behind each one."
+   }
+  },
+  {
+   "repo": "storytold/photocraft",
+   "url": "https://github.com/storytold/photocraft",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "rust"
+   ],
+   "stars": 87456,
+   "growth": {
+    "days": 7,
+    "stars": 1454,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-09-30T13:37:48Z",
+   "age_days": 94,
+   "last_push": "2027-01-02T15:14:55Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "alpha"
+   ],
+   "project_text": {
+    "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust"
+   }
+  },
+  {
+   "repo": "Jackwebs77/flashloan-arbitrage-bot",
+   "url": "https://github.com/Jackwebs77/flashloan-arbitrage-bot",
+   "categories": [
+    "design-graphics"
+   ],
+   "stars": 336,
+   "growth": {
+    "days": 7,
+    "stars": 336,
+    "basis": "since-creation",
+    "from": "2026-12-30",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-30T00:20:27Z",
+   "age_days": 3,
+   "last_push": "2027-01-02T15:24:00Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-30T01:53:32.018Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1inch). Solidity smart contract, flash-loan arbitrage, mempool scanning."
+   }
+  },
+  {
+   "repo": "kerpopule/pocket-avatar",
+   "url": "https://github.com/kerpopule/pocket-avatar",
+   "categories": [
+    "design-graphics",
+    "voice-audio"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 122,
+   "growth": {
+    "days": 7,
+    "stars": 122,
+    "basis": "since-creation",
+    "from": "2026-12-30",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-30T22:24:51Z",
+   "age_days": 2,
+   "last_push": "2027-01-02T14:30:54Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2026-12-31T15:20:10.708Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Bring any face to life in the browser: a talking, listening avatar from one photo. 2.1 MB painter, 60 fps, no server, no upload."
+   }
+  },
+  {
+   "repo": "poteto/grok-5-aaa-experiments",
+   "url": "https://github.com/poteto/grok-5-aaa-experiments",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 215,
+   "growth": {
+    "days": 7,
+    "stars": 215,
+    "basis": "since-creation",
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "created": "2027-01-01T08:13:46Z",
+   "age_days": 1,
+   "last_push": "2027-01-01T08:21:47Z",
+   "licence": "MIT",
+   "first_seen": "2027-01-01T11:11:35.106Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Built with Grok 5"
+   }
+  },
+  {
+   "repo": "aigamedev916/anime-body",
+   "url": "https://github.com/aigamedev916/anime-body",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "rust"
+   ],
+   "stars": 453,
+   "growth": {
+    "days": 7,
+    "stars": 453,
+    "basis": "since-creation",
+    "from": "2026-12-27",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-27T13:19:08Z",
+   "age_days": 6,
+   "last_push": "2026-12-29T01:39:48Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Libraries, and a browser page, that make anime-style 3D human body models from numbers such as height, girths and face width. Models come with bones, expressions and textures. Your program can use th…"
+   }
+  },
+  {
+   "repo": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "categories": [
+    "agent-skills",
+    "ai-agents",
+    "design-graphics"
+   ],
+   "stars": 70089,
+   "growth": {
+    "days": 7,
+    "stars": 1775,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-03-16T13:52:31Z",
+   "age_days": 292,
+   "last_push": "2027-01-01T19:28:50Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Skills for Designers and Engineers.",
+    "speed_claim_not_measured": "These skills aim to help you get to those right decisions faster."
+   }
+  },
+  {
+   "repo": "UriFuentes/gta6-expanded-weapon-icons",
+   "url": "https://github.com/UriFuentes/gta6-expanded-weapon-icons",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "cpp"
+   ],
+   "stars": 37,
+   "growth": {
+    "days": 7,
+    "stars": 37,
+    "basis": "since-creation",
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+   },
+   "created": "2027-01-01T05:53:52Z",
+   "age_days": 1,
+   "last_push": "2027-01-02T04:46:14Z",
+   "licence": "MIT",
+   "first_seen": "2027-01-01T18:53:25.213Z",
+   "last_updated": "2027-01-02T07:46:25.485Z",
+   "limits": [
+    "experimental"
+   ],
+   "project_text": {
+    "description": "Shows the attachments you fitted on the gun icon of the GTA 6 HUD, and unique guns in their own paint. Mod for Darner and Tequila."
+   }
+  },
+  {
+   "repo": "hridaya423/kelvin",
+   "url": "https://github.com/hridaya423/kelvin",
+   "categories": [
+    "ai-agents",
+    "design-graphics",
+    "mcp-servers"
+   ],
+   "ecosystems": [
+    "rust"
+   ],
+   "stars": 1853,
+   "growth": {
+    "days": 7,
+    "stars": 709,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-03T19:02:01Z",
+   "age_days": 29,
+   "last_push": "2027-01-02T09:22:57Z",
+   "licence": "GPL-3.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents."
+   }
+  },
+  {
+   "repo": "nexu-io/openmotion",
+   "url": "https://github.com/nexu-io/openmotion",
+   "categories": [
+    "ai-agents",
+    "video-screen",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "typescript"
+   ],
+   "stars": 22012,
+   "growth": {
+    "days": 7,
+    "stars": 1053,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-05-11T09:40:38Z",
+   "age_days": 236,
+   "last_push": "2027-01-02T00:34:14Z",
+   "licence": "Apache-2.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A f…"
+   }
+  },
+  {
+   "repo": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "categories": [
+    "ai-agents",
+    "design-graphics",
+    "agent-skills"
+   ],
+   "stars": 85187,
+   "growth": {
+    "days": 7,
+    "stars": 1107,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-04-16T18:01:16Z",
+   "age_days": 260,
+   "last_push": "2027-01-01T20:30:42Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "early development"
+   ],
+   "project_text": {
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+   }
+  },
+  {
+   "repo": "afterlight-engineering/open-maker",
+   "url": "https://github.com/afterlight-engineering/open-maker",
+   "categories": [
+    "ai-agents",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 351,
+   "growth": {
+    "days": 7,
+    "stars": 257,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-23T23:59:52Z",
+   "age_days": 9,
+   "last_push": "2027-01-01T18:49:57Z",
+   "licence": "AGPL-3.0",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T07:46:25.485Z",
+   "project_text": {
+    "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3…"
+   }
+  },
+  {
+   "repo": "arjun988/blender-skills",
+   "url": "https://github.com/arjun988/blender-skills",
+   "categories": [
+    "agent-skills",
+    "ai-agents",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "typescript"
+   ],
+   "stars": 10752,
+   "growth": {
+    "days": 7,
+    "stars": 1059,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-07-05T08:36:06Z",
+   "age_days": 181,
+   "last_push": "2026-12-29T17:01:59Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+   }
+  },
+  {
+   "repo": "meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "typescript"
+   ],
+   "stars": 38521,
+   "growth": {
+    "days": 7,
+    "stars": 959,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-01-09T16:20:32Z",
+   "age_days": 357,
+   "last_push": "2027-01-02T14:24:32Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "beta"
+   ],
+   "project_text": {
+    "description": "An open source design system that's fully customizable and agent ready"
+   }
+  },
+  {
+   "repo": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 9554,
+   "growth": {
+    "days": 7,
+    "stars": 1593,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-15T16:09:30Z",
+   "age_days": 17,
+   "last_push": "2027-01-01T08:41:41Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+   }
+  },
+  {
+   "repo": "open-pencil/open-pencil",
+   "url": "https://github.com/open-pencil/open-pencil",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "typescript",
+    "vue"
+   ],
+   "stars": 11960,
+   "growth": {
+    "days": 7,
+    "stars": 848,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-02-27T12:48:35Z",
+   "age_days": 309,
+   "last_push": "2027-01-02T15:18:07Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "AI-native design editor. Open-source Figma alternative.",
+    "speed_claim_not_measured": "Donations keep development going and make it faster."
+   }
+  },
+  {
+   "repo": "theblazehen/texfont",
+   "url": "https://github.com/theblazehen/texfont",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 178,
+   "growth": {
+    "days": 7,
+    "stars": 178,
+    "basis": "since-creation",
+    "from": "2026-12-29",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-29T11:07:30Z",
+   "age_days": 4,
+   "last_push": "2026-12-31T19:58:48Z",
+   "licence": "custom",
+   "first_seen": "2026-12-30T01:53:32.018Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "limits": [
+    "breaking changes expected"
+   ],
+   "project_text": {
+    "description": "A font that typesets LaTeX as you type"
+   }
+  },
+  {
+   "repo": "paseriINU/reference-score",
+   "url": "https://github.com/paseriINU/reference-score",
+   "categories": [
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "python"
+   ],
+   "stars": 173,
+   "growth": {
+    "days": 7,
+    "stars": 173,
+    "basis": "since-creation",
+    "from": "2026-12-31",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-31T08:13:33Z",
+   "age_days": 2,
+   "last_push": "2026-12-31T10:00:12Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-31T15:20:10.708Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "リファレンススコア：見本（リファレンス）の絵を100点として、いまの絵に場所ごとの点をつける道具"
+   }
+  },
+  {
+   "repo": "SamG-Coder/ProcThreeTree",
+   "url": "https://github.com/SamG-Coder/ProcThreeTree",
+   "categories": [
+    "design-graphics",
+    "games"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 2393,
+   "growth": {
+    "days": 7,
+    "stars": 698,
+    "basis": "star-history",
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+   },
+   "created": "2026-12-11T20:35:36Z",
+   "age_days": 21,
+   "last_push": "2027-01-01T22:42:38Z",
+   "licence": "MIT",
+   "first_seen": "2026-12-28T09:55:17.860Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "Make procedural trees, plants and whole scenes in your browser, then take them to Unity, Unreal Engine, Godot, Blender or Three.js. Every tree comes from a recipe, so you can change its height, age,…"
+   }
+  },
+  {
+   "repo": "gmmsys/Fabric-Simulator",
+   "url": "https://github.com/gmmsys/Fabric-Simulator",
+   "categories": [
+    "science-education",
+    "design-graphics"
+   ],
+   "ecosystems": [
+    "javascript"
+   ],
+   "stars": 126,
+   "growth": {
+    "days": 7,
+    "stars": 126,
+    "basis": "since-creation",
+    "from": "2026-12-31",
+    "to": "2027-01-02"
+   },
+   "created": "2026-12-31T21:14:29Z",
+   "age_days": 1,
+   "last_push": "2027-01-01T08:54:12Z",
+   "licence": "MIT",
+   "first_seen": "2027-01-01T11:11:35.106Z",
+   "last_updated": "2027-01-02T15:23:05.286Z",
+   "project_text": {
+    "description": "紐と布の試着室 | Interactive 3D cloth simulation for desktop and touch browsers by AiDeNier."
+   }
+  }
+ ]
+}

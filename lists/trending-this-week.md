@@ -1,0 +1,108 @@
+# Trending new GitHub tools this week
+
+Updated 2027-01-02 15:23 UTC. Repositories created in the last year, ranked by recent growth and project health.
+
+| Tool | What it does | Stars | Gained in 7 days | Age | Known limits |
+| --- | --- | ---: | ---: | ---: | --- |
+| [DeadInternetStudios/wet\-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real\-time 3D lighting and weather… | 5,949 | +5,949 | 2 days |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | 37,691 | +23,586 | 21 days | README: pre-alpha, README: breaking changes expected, README: unaudited |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the br… | 6,036 | +6,036 | 5 days | README: experimental |
+| [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny do… | 17,021 | +15,943 | 54 days |  |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 16,364 | +11,666 | 8 days |  |
+| [koalabrezo/ValEngine](https://github.com/koalabrezo/ValEngine) | Free, open\-source, fan\-made VALORANT trainer with its own engine. | 1,265 | +1,265 | 36 h |  |
+| [achimala/superdream](https://github.com/achimala/superdream) | An iOS emulator that gives classic games modern graphics. | 1,119 | +1,119 | 34 h |  |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | A code\-first film studio written in Blood | 9,549 | +8,176 | 7 days | README: breaking changes expected |
+| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | HarmonyOS as an ordinary app on arm64 Android phones&#58; no VM, no root | 3,845 | +3,845 | 5 days | README: early development |
+| [colombo\-77/Trapman](https://github.com/colombo-77/Trapman) | Endless honeypot maze for AI attack agents | 3,119 | +3,119 | 4 days |  |
+| [chayanforyou/OpenScanner](https://github.com/chayanforyou/OpenScanner) | A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No accoun… | 1,751 | +1,751 | 2 days |  |
+| [context\-dot\-dev/blood\-browser](https://github.com/context-dot-dev/blood-browser) | A headless browser written from scratch in Blood&#58; HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file | 6,587 | +5,590 | 7 days | README: experimental |
+| [mino\-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python | 2,937 | +2,937 | 4 days |  |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine&#58; ARM64 natively, x64 and 32\-bit x86 with Windows\' own translator. A user\-mode NT… | 5,892 | +5,100 | 7 days | README: beta |
+| [Khizarshah01/cloche](https://github.com/Khizarshah01/cloche) | Your whole menu bar, under glass. A free Mac app. | 617 | +617 | 20 h |  |
+| [0x0funky/agent\-sprite\-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that make 2D game assets&#58; pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can p… | 17,053 | +9,296 | 253 days |  |
+| [physicsdolphin/nv\-uefi\-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | UEFI pre\-driver NVIDIA GPU unlocker \( SS\+rebar\+GPC/TPC etc.\) for Windows Linux Hackintosh and all EFI\-bootable system \(Rust\)&#58; SEC2 scrubber… | 10,729 | +6,693 | 68 days |  |
+| [anomalyco/bleed](https://github.com/anomalyco/bleed) | A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. | 2,563 | +2,563 | 4 days |  |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription \(e.g. Claude Code, Grok, Agy, Codex\). Available on desktop, mobile and remote… | 231,143 | +16,284 | 291 days |  |
+| [fournarin/claymation](https://github.com/fournarin/claymation) | Draw something and it comes alive in clay. A stop\-motion clay kit for three.js, with a skill for your coding agent. | 2,406 | +2,308 | 22 days |  |
+| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude\! \(╬▔皿▔\)╯ | 3,679 | +3,638 | 10 days |  |
+| [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Run unmodified Windows 10 Mobile \(ARM64\) natively on Android, inside an ordinary app. No root, no virtual machine. | 1,569 | +1,569 | 5 days | README: early development |
+| [Zefan\-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) | LastKV is a unified PyTorch \+ Triton library for 1\-layer shared KV cache inference and training across three generative modalities&#58; 3D Nove… | 992 | +992 | 3 days |  |
+| [yushui2022/Moltskin\-Browser](https://github.com/yushui2022/Moltskin-Browser) | Open\-source anti\-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents \(Claude, G… | 3,407 | +2,788 | 68 days |  |
+| [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | Windows shell replacement in Rust&#58; taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | 22,751 | +7,239 | 46 days |  |
+| [34306/jinsb](https://github.com/34306/jinsb) | a random injection tool for sb and apps | 1,550 | +1,550 | 3 days | no licence detected |
+| [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. | 1,542 | +1,542 | 4 days |  |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达 | 25,458 | +6,858 | 316 days |  |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Self\-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. | 62,450 | +8,901 | 85 days |  |
+| [recompdev/tequila](https://github.com/recompdev/tequila) | Tequila — Visual\-parity &amp; stability launcher for Windows \(NVIDIA RTX\) — flagship ray tracing, refined shaders, smooth frame pacing, and a c… | 3,569 | +2,612 | 21 days |  |
+| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | A fast file manager for Windows and macOS that never freezes&#58; tabs, dual panes, archives as folders, Quick Look\-style previews. A File Expl… | 29,435 | +6,811 | 55 days |  |
+| [iagoesteevezz/toysRust](https://github.com/iagoesteevezz/toysRust) | A lightweight, drop\-in replacement for Microsoft PowerToys, written in Rust&#58; 42 Windows utilities in one tiny process. | 1,732 | +1,732 | 6 days |  |
+| [anomalyco/blood\-sound](https://github.com/anomalyco/blood-sound) | A code\-first sound studio written in Blood | 442 | +442 | 36 h | README: breaking changes expected |
+| [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) | Ultra\-fast, memory\-safe AnyDesk/RustDesk reimagined in Blood&#58; 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty\-tile codec, unified hbbs\+hbbr… | 1,274 | +1,274 | 6 days | README: pre-alpha, README: experimental, README: unaudited |
+| [Panniantong/Agent\-Reach](https://github.com/Panniantong/Agent-Reach) | Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero A… | 132,534 | +8,656 | 312 days |  |
+| [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) | an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task | 1,933 | +1,676 | 7 days |  |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and more from any computer or phone | 121,158 | +8,170 | 327 days |  |
+| [morluto/rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord&#58; https&#58;//discord.gg/reatools | 520,346 | +8,868 | 263 days |  |
+| [SenmuuuuW/dsh\-Grind](https://github.com/SenmuuuuW/dsh-Grind) | DSH\-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。 | 1,575 | +1,445 | 8 days |  |
+| [cheng8214/LenoMusic](https://github.com/cheng8214/LenoMusic) | 一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载 | 3,870 | +2,463 | 86 days |  |
+| [owngoal\-dev/TrollStore3](https://github.com/owngoal-dev/TrollStore3) | TrollStore 3.0.0 for iOS 26.0–26.7.5 — CoreTrust K52 multi\-signer chain back\-pointer exploit and productization | 254 | +254 | 16 h |  |
+| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal&#58;… | 1,771 | +1,506 | 8 days |  |
+| [s\-kris/transfuse](https://github.com/s-kris/transfuse) | A 2.36 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood. | 864 | +864 | 4 days | README: beta, README: early development |
+| [KinGao294/voicedive](https://github.com/KinGao294/voicedive) | 🎙️ 开源版 OpenAI SkyDive（\~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 \+ 蓝光圈 UI \+ 搭载记忆模块系统。Open\-s… | 503 | +503 | 2 days |  |
+| [lusor\-ai/lusor](https://github.com/lusor-ai/lusor) | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. | 3,471 | +2,219 | 93 days |  |
+| [ccch1mneyyy/dsh\-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh\-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 | 89,792 | +10,676 | 69 days |  |
+| [harshabuddala/bloodytube](https://github.com/harshabuddala/bloodytube) | YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood. | 1,000 | +1,000 | 2 days |  |
+| [rysana\-os/ftlc](https://github.com/rysana-os/ftlc) | FTLC is a C and C\+\+ compiler | 2,372 | +2,134 | 7 days |  |
+| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. | 35,112 | +7,348 | 54 days |  |
+| [alecharmon/smear](https://github.com/alecharmon/smear) | Audio and video tools in Blood with an FFmpeg\-compatible command line for macOS and Linux. | 573 | +573 | 3 days |  |
+| [Angelydapeely56/Mystify](https://github.com/Angelydapeely56/Mystify) | Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, an… | 1,357 | +1,200 | 9 days |  |
+| [LeoBernazzoli/co\-op](https://github.com/LeoBernazzoli/co-op) | Catch the merge conflict before your coding agent writes it. Plugin for teams on Claude Code, Codex and other coding agents, with a small r… | 1,132 | +1,063 | 18 days |  |
+| [adramelech\-labs/not\-just\-x](https://github.com/adramelech-labs/not-just-x) | Anti\-slop and humanizer skill for every medium&#58; English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine\-ma… | 1,213 | +1,213 | 5 days |  |
+| [Ray\-lea/Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. | 48,239 | +9,885 | 82 days |  |
+| [DEEIX\-AI/Winc](https://github.com/DEEIX-AI/Winc) | winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files… | 10,680 | +3,532 | 59 days |  |
+| [stlin256/paper\-broadside](https://github.com/stlin256/paper-broadside) | 岸舰导弹\-向海军论文开炮！ \| Paper Broadside · Open research evidence registry | 1,110 | +1,110 | 4 days |  |
+| [shibten/SOLBE](https://github.com/shibten/SOLBE) | Film simulation and single\-photo lens bokeh for iPhone | 624 | +624 | 3 days |  |
+| [fr4gout/glide](https://github.com/fr4gout/glide) | A mouse cursor for Windows that glides, made of liquid glass, metal, ink or clay. Built with Rust. | 383 | +383 | 3 days |  |
+| [ashhart/HKV](https://github.com/ashhart/HKV) | HorizonKV | 901 | +896 | 7 days |  |
+| [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) | The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood. | 481 | +481 | 2 days | README: early development |
+| [yasirnoori/unslop\-dashboard](https://github.com/yasirnoori/unslop-dashboard) | A Claude skill that turns a vibecoded dashboard into one that looks designed. | 1,749 | +1,749 | 2 days |  |
+| [constantterm/gln](https://github.com/constantterm/gln) | Langlands reciprocity, Ramanujan, Selberg, etc. for \$\\mathrm\{GL\}n\$ over number fields, algebraicity of \$\\lambda \= 1/4\$ Maass forms, grand R… | 3,172 | +3,172 | 4 days |  |
+| [toyxyz/Anime\-Character\-AI\-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) | A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents. | 970 | +970 | 3 days |  |
+| [tiann/iDroid](https://github.com/tiann/iDroid) | Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation. | 26,076 | +4,409 | 24 days | README: early development |
+| [nassim\-arifette/mobile\-runner](https://github.com/nassim-arifette/mobile-runner) | Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both. | 1,835 | +1,661 | 15 days | README: experimental |
+| [enzoreael/freeside](https://github.com/enzoreael/freeside) | On\-device IPA signer and installer for iPhone, powered by lara\-f2 / lara\-nonce | 903 | +903 | 3 days |  |
+| [DeadInternetStudios/100x\-engineer\-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production\-ready code | 13,671 | +3,531 | 40 days |  |
+| [wenfengwang/paddock](https://github.com/wenfengwang/paddock) | \#1 open\-source platform for building self\-improving, always\-on agents at scale. | 249 | +249 | 37 h |  |
+| [oh\-ashen\-one/pokemon\-legends\-skyreach](https://github.com/oh-ashen-one/pokemon-legends-skyreach) | A free, fan\-made open\-world Pokémon game in the browser. Explore, catch, battle, and fly. Made just for fun, never for money. All rights be… | 278 | +278 | 22 h |  |
+| [thumanggors/cancut](https://github.com/thumanggors/cancut) | Editor video open source untuk Windows dan Android, tanpa watermark \| Free video editor in Rust | 955 | +955 | 5 days |  |
+| [Accio\-org/SkyCUA](https://github.com/Accio-org/SkyCUA) | ⚡ SkyCUA \| Real\-time computer use — act fast, think when needed. | 1,551 | +1,551 | 3 days |  |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .agents directory. | 365,800 | +7,445 | 333 days |  |
+| [Ping\-2o/lara\-f2](https://github.com/Ping-2o/lara-f2) | lara customization toolbox ported to the ANE kernel R/W exploit. | 981 | +954 | 7 days |  |
+| [promptnpray/zelda\-a\-link\-to\-the\-past\-3d\-remaster](https://github.com/promptnpray/zelda-a-link-to-the-past-3d-remaster) | A Link to the Past as a real 3D world with pixel art characters \(HD\-2D\). Fan mod, contains no game data. | 417 | +417 | 4 days |  |
+| [34306/TrollStore3\-Installer](https://github.com/34306/TrollStore3-Installer) | random installer for trollstore3 | 478 | +478 | 7 h | no licence detected |
+| [future\-agi/future\-agi](https://github.com/future-agi/future-agi) | Open\-source, end\-to\-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Da… | 8,775 | +2,705 | 254 days |  |
+| [felixgrey42/honglou\-daguan](https://github.com/felixgrey42/honglou-daguan) | 红楼大观 · 《红楼梦》前八十回与依癸酉本拟续的后廿八回，随文笺注、人物小像、书影对读。 | 432 | +432 | 24 h | no licence detected |
+| [sunmodza/picgrep](https://github.com/sunmodza/picgrep) | Grep for local images in Rust — search by objects, layout, OCR &amp; CLIP for terminals and AI agents. | 479 | +479 | 3 days | README: alpha |
+| [heygen\-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open\-source AI video editor&#58; edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML,… | 118,691 | +4,350 | 298 days |  |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Render Anything Engine&#58; tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered o… | 10,757 | +3,883 | 75 days |  |
+| [pingdotgg/t3os](https://github.com/pingdotgg/t3os) | An OS for your agents. Pretty sloppy. Early alpha. Be careful. | 2,433 | +1,440 | 12 days | README: alpha, README: breaking changes expected |
+| [kolbicz/Cyanide\-terminus](https://github.com/kolbicz/Cyanide-terminus) | Cyanide 2.0, powered by Terminus. An open\-source tweak runner and system customization toolkit for iOS 27.0\-27.2.1, featuring SpringBoard t… | 758 | +741 | 7 days | README: beta |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Cinematic launch films and motion design from code, directed by your coding agent. | 17,586 | +4,200 | 95 days |  |
+| [pandaJS404/ViewRS](https://github.com/pandaJS404/ViewRS) | 纯原生极简 GPU 加速跨平台图片查看器 \| Fast, minimalist GPU\-accelerated image viewer \(Rust \+ GPUI, MIT, \~7 MB installer, 30 MB RAM, 24 RAW/SVG/JXL/AVIF, na… | 1,020 | +950 | 13 days |  |
+| [affaan\-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research\-first development for Claude Code, Cod… | 333,492 | +4,321 | 349 days |  |
+| [Spidermonkey1234/gleam\-os](https://github.com/Spidermonkey1234/gleam-os) | GleamOS by Gleam Studios — 350 MB RAM Liquid Glass OS \(Debian 13 \+ Wayland\) that revives old PCs and runs Windows .EXE, Android .APK, macOS… | 1,026 | +849 | 13 days |  |
+| [kevinzhow/mili\-tts](https://github.com/kevinzhow/mili-tts) | A tiny Chinese neural speech synthesizer&#58; text to 24 kHz audio in pure Rust &amp; GGUF | 802 | +802 | 5 days |  |
+| [LocalMaxxer/LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer) | Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust \+ Vulkan engine for Windows, Mac and Linu… | 1,784 | +1,494 | 18 days |  |
+| [every\-app/openhawk](https://github.com/every-app/openhawk) | The PostHog alternative that\'s 10x cheaper, 10x easier to self\-host, and 100% open source. | 745 | +745 | 4 days |  |
+| [Keven\-Crick/esp32\-space\-observatory](https://github.com/Keven-Crick/esp32-space-observatory) | Hear satellites with a \$6 ESP32\-C6 and a sticker antenna on a window. Receive\-only firmware built on ESP\-SDR, decoders for Starlink Direct… | 856 | +783 | 7 days |  |
+| [anton\-shuravin/anticancer\-molecules\-72](https://github.com/anton-shuravin/anticancer-molecules-72) | 72 new computational anticancer small\-molecule leads across 12 drug\-resistant human cancer mutations \(0/72 in PubChem 119M\+ or patents\)&#58; 37… | 565 | +565 | 2 days |  |
+| [hyp3rclaw/crayon\-humans](https://github.com/hyp3rclaw/crayon-humans) | Open\-source 3D character creator &amp; animation editor in the browser — zero install, 2,113\+ animations, cloth sim, sculpting, scriptable by A… | 381 | +381 | 36 h |  |
+| [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | Your own voice AI assistant for Windows and Android, for \$0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything ri… | 6,878 | +2,206 | 35 days |  |
+| [yzddmr6/onepluspad\-2pro\-macos](https://github.com/yzddmr6/onepluspad-2pro-macos) | 在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro \(Snapdragon 8 Elite\) | 4,708 | +2,012 | 33 days |  |
+| [wrong\-nebula/sculta](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure\-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender&#58; B\-rep modeling, CLI, and MCP server | 44,161 | +4,978 | 30 days |  |
+| [kantiai/kanti\-tts](https://github.com/kantiai/kanti-tts) | English text to speech in 254 KB, engine included. Plain C99. | 497 | +497 | 6 days |  |
+| [awesamarth/bloodify](https://github.com/awesamarth/bloodify) | Spotify, rebuilt from scratch in Blood. A 7 MB player for the Mac. Unofficial. | 469 | +469 | 5 days | README: breaking changes expected |
+| [firecrawl/firecrawl\-blood](https://github.com/firecrawl/firecrawl-blood) | Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve. | 446 | +446 | 4 days | README: pre-alpha, README: unaudited |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | The \#1 open\-source alternative to OpenAI Skydive. Talk, it clicks. Voice \+ screen agent for macOS that works with any model. | 49,185 | +5,002 | 18 days | README: experimental |
+| [andrew\-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | GFlow for AI Agents — a free, open\-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos w… | 2,188 | +2,188 | 4 days | README: beta, README: breaking changes expected |
+
+Descriptions are each project's own words. Growth is measured unless it says estimate. [How the ranking works](https://github.com/akalstack/newfound/blob/main/docs/ranking.md).

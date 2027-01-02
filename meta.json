@@ -1,0 +1,33 @@
+{
+ "generatedAt": "2027-01-02T15:23:05.286Z",
+ "tools": 2412,
+ "excluded": 1402,
+ "discovered": 3582,
+ "newlySeen": 97,
+ "histories": 696,
+ "icons": {
+  "avatar": 1079,
+  "repo": 638,
+  "readme": 465,
+  "homepage": 224,
+  "generated": 6
+ },
+ "requests": 943,
+ "growthBasis": {
+  "day": {
+   "snapshots": 2230,
+   "since-creation": 126,
+   "star-history": 56
+  },
+  "week": {
+   "since-creation": 470,
+   "star-history": 1909,
+   "average": 33
+  },
+  "month": {
+   "since-creation": 844,
+   "star-history": 1539,
+   "average": 29
+  }
+ }
+}

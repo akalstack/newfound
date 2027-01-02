@@ -1,0 +1,63 @@
+# New and trending GitHub tools: Testing and code quality
+
+Updated 2027-01-02 15:23 UTC. The top 55 of 55, ranked by the last 7 days.
+
+| Tool | What it does | Stars | Gained in 7 days | Age | Known limits |
+| --- | --- | ---: | ---: | ---: | --- |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Self\-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. | 62,450 | +8,901 | 85 days |  |
+| [adramelech\-labs/not\-just\-x](https://github.com/adramelech-labs/not-just-x) | Anti\-slop and humanizer skill for every medium&#58; English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine\-ma… | 1,213 | +1,213 | 5 days |  |
+| [future\-agi/future\-agi](https://github.com/future-agi/future-agi) | Open\-source, end\-to\-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Da… | 8,775 | +2,705 | 254 days |  |
+| [DoneitP1/DepBisect](https://github.com/DoneitP1/DepBisect) | Find dependency\-update combinations that break your tests in reproducible clean Python environments. | 266 | +266 | 6 days |  |
+| [DeadInternetStudios/unfuck](https://github.com/DeadInternetStudios/unfuck) | How fucked am I? Get a tech debt score and a roast, then unfuck it. A vibe code cleanup specialist&#58; the AI slop cleaner skill for Claude Co… | 235 | +235 | 44 h |  |
+| [alibaba/open\-code\-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle\-tested at Alibaba\'s scale. Hybrid architecture code review tool&#58; deterministic pipelines \+ LLM Agent, preci… | 62,530 | +1,153 | 229 days |  |
+| [tobi/try\-blood](https://github.com/tobi/try-blood) | An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual\-architecture Cosmopolitan builds. | 126 | +126 | 3 days | README: experimental, no licence detected |
+| [mikedesu/berserker](https://github.com/mikedesu/berserker) | Rust, provider\-agnostic autonomous security testing &amp; bug\-bounty agent harness for local and cloud LLMs, built for long unattended runs. | 87 | +87 | 42 h |  |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Ship agent\-written code you can trust&#58; review, QA, a destructive\-command guard and PRs that carry their own evidence, for Claude Code and o… | 147,014 | +1,122 | 296 days |  |
+| [zyromay/WinkyUpscaler\-2](https://github.com/zyromay/WinkyUpscaler-2) | Fast, faithful 4x image super\-resolution&#58; weights, WinkyNet and benchmarks | 196 | +196 | 6 days |  |
+| [voyager\-so/three\-waterworks](https://github.com/voyager-so/three-waterworks) | Real\-time WebGPU water for Three.js&#58; oceans, coasts, rivers and pools | 156 | +156 | 5 days |  |
+| [soatok/nopilot](https://github.com/soatok/nopilot) | GitHub Action to automatically close Pull Requests that come with nonconsensual \"Copilot reviews\" | 25 | +25 | 21 h |  |
+| [Aero\-by\-AI/demiurge](https://github.com/Aero-by-AI/demiurge) | Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attentio… | 125 | +125 | 4 days |  |
+| [Mail\-0/BloodUI](https://github.com/Mail-0/BloodUI) | GPUI replicated in Bloodlang with full parity | 227 | +227 | 6 days |  |
+| [JoasASantos/NeuroArtex](https://github.com/JoasASantos/NeuroArtex) | Autonomous Red Team and Penetration Testing Platform | 134 | +134 | 5 days |  |
+| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Self\-hosted workflows for coding\-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includ… | 7,461 | +316 | 158 days |  |
+| [AIRnakman/ai\-benchmarking](https://github.com/AIRnakman/ai-benchmarking) | AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking… | 325 | +325 | 5 days | no licence detected |
+| [manireddy11/Codobz](https://github.com/manireddy11/Codobz) | Pure Blood dual\-mode code review and pre\-push conflict\-detection agent \(local Git hook \+ GitHub Actions PR reviewer\) | 18 | +18 | 22 h |  |
+| [zuhairhalawa/idorbite](https://github.com/zuhairhalawa/idorbite) | Static scanner that flags sibling\-handler authorization gaps \(IDOR / broken object\-level authorization\) in JS/TS backends — finds handlers… | 2,769 | +1,923 | 57 days |  |
+| [ruimachado\-orbit/claude\-software\-factory](https://github.com/ruimachado-orbit/claude-software-factory) | Software factory for Claude Code&#58; spec, build, cross\-model review, evals and a cockpit | 22 | +22 | 21 h |  |
+| [markmini1234/ARTEX\-Ultra](https://github.com/markmini1234/ARTEX-Ultra) | A self\-defending security agent platform \(Go backend \+ Next.js frontend\)&#58; LLM multi\-agent penetration testing, wrapped in a policy gate tha… | 1,743 | +357 | 27 days |  |
+| [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | The best\-benchmarked open\-source AI memory system. And it\'s free. | 61,261 | +146 | 272 days |  |
+| [anomalyco/tear](https://github.com/anomalyco/tear) | Deterministic simulation and model\-based testing. Verify your code. | 2,432 | +137 | 22 days |  |
+| [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | \#1 Persistent memory for AI coding agents based on real\-world benchmarks | 31,253 | +137 | 311 days |  |
+| [e2e\-inc/e2e](https://github.com/e2e-inc/e2e) | e2e \(e2e.com\) is an open source testing framework for web, mobile and desktop. Use precise locators, plain\-language steps, or mix both in o… | 15,522 | +144 | 164 days |  |
+| [Jakeschincariol/instagram\-agent\-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Thirteen Claude skills that run an Instagram account&#58; Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a hu… | 15,152 | +683 | 111 days |  |
+| [khang99kl/ai\-pentest](https://github.com/khang99kl/ai-pentest) | ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相… | 1,308 | +122 | 11 days |  |
+| [baidu/Unlimited\-SVG](https://github.com/baidu/Unlimited-SVG) | Unlimited SVG Works&#58; Trace On — Projection of Visual Worlds into SVG\-Anything | 6,394 | +255 | 38 days |  |
+| [alchaincyf/darwin\-skill](https://github.com/alchaincyf/darwin-skill) | 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 \| Autoresearch\-inspired autonomous skill optimization for Claude Code. Evaluate, improve, tes… | 7,595 | +144 | 264 days |  |
+| [repowise\-dev/repowise](https://github.com/repowise-dev/repowise) | More than a code graph \- an open source index that joins your code to its past bugs, related changes, team decisions and production errors.… | 8,743 | +51 | 285 days |  |
+| [tirth8205/code\-review\-graph](https://github.com/tirth8205/code-review-graph) | Local\-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, wi… | 33,360 | +91 | 309 days | README: breaking changes expected |
+| [windows\-GPU\-UNLOCK/Windows\-GPU\-UNLOCK](https://github.com/windows-GPU-UNLOCK/Windows-GPU-UNLOCK) | Windows GPU UNLOCK&#58; RTX3090 UEFI port, Korean no\-reset Windows boot guide, verified source and benchmark evidence | 2,849 | +105 | 74 days |  |
+| [deterministic\-machines/deslop\-please](https://github.com/deterministic-machines/deslop-please) | Bring \(back\) sanity to your code | 2,148 | +42 | 41 days |  |
+| [osert\-org/osert\-suite](https://github.com/osert-org/osert-suite) | OSERT Suite&#58; free and open\-source web security testing. Intercepting proxy, Repeater, Intruder, Collaborator and a built\-in ZAP scanner. Li… | 3,401 | +58 | 75 days |  |
+| [google/artemis](https://github.com/google/artemis) | ARTEMIS turns natural\-language instructions into reliable Android automation. It automates end\-to\-end workflows, captures logs, and integra… | 19,984 | +299 | 141 days |  |
+| [jiwoochris/artex\-global](https://github.com/jiwoochris/artex-global) | Global edition of ARTEX — an LLM multi\-agent autonomous penetration\-testing framework. English default, switchable to Korean/Chinese/Spanis… | 7,132 | +260 | 91 days |  |
+| [oritera/Cairn](https://github.com/oritera/Cairn) | Cairn is a general\-purpose AI state\-space search engine, validated first on autonomous penetration testing. Sometimes misspelled as Carin. | 7,972 | +218 | 258 days |  |
+| [openqodex/openqodex](https://github.com/openqodex/openqodex) | Open source AI code review \(Apache 2.0\), an alternative to CodeRabbit and Greptile. Choose your review model or use your ChatGPT subscripti… | 1,702 | +18 | 92 days |  |
+| [DeadInternetStudios/unslop\-godot](https://github.com/DeadInternetStudios/unslop-godot) | Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor | 1,363 | +21 | 30 days |  |
+| [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu) | AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI\-Generated Japanese into Natural Japanese | 3,941 | +49 | 94 days |  |
+| [anomalyco/blood\-benchmarks](https://github.com/anomalyco/blood-benchmarks) | Reproducible, zero\-unsafe Blood benchmarks against Rust, C, C\+\+, Go, and Zig | 59 | about +38 (estimate) | 10 days |  |
+| [O2eg/prompt\-and\-agent\-engineering](https://github.com/O2eg/prompt-and-agent-engineering) | A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with… | 1,676 | +181 | 22 days |  |
+| [millionco/react\-doctor](https://github.com/millionco/react-doctor) | Your agent writes bad React. This catches it | 15,389 | +25 | 323 days |  |
+| [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | One 8 KB skill that replaces REA \(Reverse Engineer Anything\)&#58; plain CLI tools, no MCP. Benchmarked&#58; 38% faster, 35% cheaper. | 5,655 | +48 | 77 days |  |
+| [wiseaser/qwen4\-35b\-on\-8gb\-vram\-80toks](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) | Qwen4\-35B\-A3B \(UD\-IQ4\_XS\) on a single RTX 3060 8GB \+ 32GB RAM with the Strata 0.1.74 engine&#58; 87 tok/s peak decode, \~70 tok/s daily, 1483 to… | 632 | +53 | 27 days | no licence detected |
+| [vercel\-labs/run](https://github.com/vercel-labs/run) | A secure and efficient alternative to \`eval\` for coding agents | 132 | +2 | 151 days |  |
+| [duty1g/x64dbg\-mcp\-server](https://github.com/duty1g/x64dbg-mcp-server) | x64dbg\-MCP Server is a native MCP \(Model Context Protocol\) plugin for x64dbg that exposes the debugger\'s full functionality over HTTP. Conn… | 3,065 | +19 | 133 days |  |
+| [wuyoscar/AISafetyHot](https://github.com/wuyoscar/AISafetyHot) | AI Safety HOT&#58; daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Websit… | 2,043 | +10 | 93 days | README: breaking changes expected |
+| [laravel/pao](https://github.com/laravel/pao) | PAO is agent\-optimized output for PHP testing tools. | 740 | +0 | 282 days |  |
+| [vercel\-labs/openreview](https://github.com/vercel-labs/openreview) | An open\-source, self\-hosted AI code review bot powered by Vercel. | 1,727 | about +39 (estimate) | 306 days | README: beta, README: breaking changes expected, no licence detected |
+| [laravel/package\-skeleton](https://github.com/laravel/package-skeleton) | Skeleton for Laravel packages | 74 | +0 | 254 days |  |
+| [noahdunnagan/fsearch](https://github.com/noahdunnagan/fsearch) | Whole\-disk file search for macOS&#58; fuzzy names, typo tolerance, indexed content grep. \~1 ms over 8M files. | 2,270 | +7 | 85 days |  |
+| [AhmadHassan\-BTed/OpenHeart](https://github.com/AhmadHassan-BTed/OpenHeart) | Succinct Compositional Program Graph \(SCPG\) static analysis engine &amp; 14\-diagram UML generator in Rust. | 5,859 | +6 | 146 days | README: experimental |
+| [laravel/laravel\-framework\-benchmarking\-2026](https://github.com/laravel/laravel-framework-benchmarking-2026) | Seven implementations of the same small JSON API, built for the Laravel Cloud framework benchmarks. Each uses MySQL and exposes GET /api/v1… | 13 | +0 | 39 days | no licence detected |
+| [pathwaycom/arc\-task\-gen](https://github.com/pathwaycom/arc-task-gen) | Generates original ARC\-AGI\-1\-style tasks distribution\-matched to the public eval set. | 10,722 | +2 | 151 days |  |
+
+Descriptions are each project's own words. Growth is measured unless it says estimate. [How the ranking works](https://github.com/akalstack/newfound/blob/main/docs/ranking.md).
