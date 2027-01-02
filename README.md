@@ -93,20 +93,20 @@ Agents that can fetch a URL can read the JSON files directly. [llms.txt](llms.tx
 ## Rising now
 
 <!-- rising:start -->
-As of 2027-01-01, from 2,348 tools. This block is refreshed once a day; the linked lists are refreshed on every run.
+As of 2027-01-02, from 2,348 tools. This block is refreshed once a day; the linked lists are refreshed on every run.
 
 | Tool | What it does | Stars | Gained in 7 days | Age | Known limits |
 | --- | --- | ---: | ---: | ---: | --- |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 14,281 | +14,141 | 7 days |  |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | 32,761 | +22,645 | 20 days | README: pre-alpha, README: breaking changes expected, README: unaudited |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | A code\-first film studio written in Blood | 8,525 | +8,525 | 6 days | README: breaking changes expected |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the br… | 4,459 | +4,459 | 3 days | README: experimental |
-| [DeadInternetStudios/wet\-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real\-time 3D lighting and weather… | 3,990 | +3,990 | 33 h |  |
-| [context\-dot\-dev/blood\-browser](https://github.com/context-dot-dev/blood-browser) | A headless browser written from scratch in Blood&#58; HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file | 5,947 | +5,947 | 6 days | README: experimental |
-| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | HarmonyOS as an ordinary app on arm64 Android phones&#58; no VM, no root | 3,308 | +3,308 | 3 days | README: early development |
-| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine&#58; ARM64 natively, x64 and 32\-bit x86 with Windows\' own translator. A user\-mode NT… | 4,411 | +4,411 | 6 days | README: beta |
-| [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny do… | 14,719 | +12,390 | 52 days |  |
-| [0x0funky/agent\-sprite\-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art&#58; characters, moves, maps, and now whole games you can play in the browser. | 16,010 | +8,268 | 252 days |  |
+| [DeadInternetStudios/wet\-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real\-time 3D lighting and weather… | 5,277 | +5,277 | 2 days |  |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | A stupidly fast language for building anything. | 35,756 | +23,586 | 20 days | README: pre-alpha, README: breaking changes expected, README: unaudited |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the br… | 5,348 | +5,348 | 4 days | README: experimental |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 15,400 | +11,666 | 8 days |  |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | A code\-first film studio written in Blood | 9,141 | +8,176 | 7 days | README: breaking changes expected |
+| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | HarmonyOS as an ordinary app on arm64 Android phones&#58; no VM, no root | 3,639 | +3,639 | 4 days | README: early development |
+| [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny do… | 16,206 | +14,501 | 53 days |  |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine&#58; ARM64 natively, x64 and 32\-bit x86 with Windows\' own translator. A user\-mode NT… | 5,232 | +5,232 | 6 days | README: beta |
+| [koalabrezo/ValEngine](https://github.com/koalabrezo/ValEngine) | Free, open\-source, fan\-made VALORANT trainer with its own engine. | 739 | +739 | 21 h |  |
+| [context\-dot\-dev/blood\-browser](https://github.com/context-dot-dev/blood-browser) | A headless browser written from scratch in Blood&#58; HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file | 6,372 | +5,590 | 7 days | README: experimental |
 
 More: [trending this week](https://github.com/akalstack/newfound/blob/data/lists/trending-this-week.md), [created in the last 48 hours](https://github.com/akalstack/newfound/blob/data/lists/created-in-the-last-48-hours.md), [all categories](https://github.com/akalstack/newfound/blob/data/lists/README.md).
 
